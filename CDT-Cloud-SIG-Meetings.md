@@ -1,0 +1,38 @@
+## Purpose
+
+Connect with the people behind CDT Cloud in one of our virtual CDT Cloud community meetings.
+In these meetings, we discuss the status of all CDT Cloud projects, coordinate tasks, and exchange ideas.
+These meetings are open to everyone interested in CDT Cloud! Feel free to join!
+
+## Upcoming dates and connection details
+
+We meet every month on the third Monday at 15:00 Central European Time.
+The next meetings are:
+
+  * Monday, April 17, 2023 · 15:00 – 16:00 · <https://meet.google.com/fyw-gpev-ujs>
+  * Monday, May 15, 2023 · 15:00 – 16:00 · <https://meet.google.com/fyw-gpev-ujs>
+  * Monday, June 19, 2023 · 15:00 – 16:00 · <https://meet.google.com/fyw-gpev-ujs>
+  * Monday, July 17, 2023 · 15:00 – 16:00 · <https://meet.google.com/fyw-gpev-ujs>
+  * Monday, August 21, 2023 · 15:00 – 16:00 · <https://meet.google.com/fyw-gpev-ujs>
+  * Monday, September 18, 2023 · 15:00 – 16:00 · <https://meet.google.com/fyw-gpev-ujs>
+  * Monday, October 16, 2023 · 15:00 – 16:00 · <https://meet.google.com/fyw-gpev-ujs>
+  * Monday, November 20, 2023 · 15:00 – 16:00 · <https://meet.google.com/fyw-gpev-ujs>
+  * Monday, December 18, 2023 · 15:00 – 16:00 · <https://meet.google.com/fyw-gpev-ujs>
+
+## Agenda
+
+### April 17, 2023
+
+* CDT Cloud Update [Philip]
+* Updates on components
+  * CDT Cloud Blueprint [Stefan]
+  * Trace Compass Cloud [Matthew/Bernd]
+  * CDT GDB DAP Adapter and Amalgamator [Jonah]
+  * VS Code Memory Inspector [Rob]
+  * VS Code Clangd Multi-project [Philip]
+* Marketing [Jonas]
+* Action items of previous meeting
+  * Provide release of your component for the Theia Community Release [all]
+  * Update CDT.cloud → CDT Cloud where applicable [all]
+  * CDT Cloud website/readme update, logo, etc. [Philip]
+* Feedback, Ideas, Discussions
