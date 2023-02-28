@@ -23,8 +23,8 @@ The next meetings are:
 
 ### April 17, 2023
 
-* Welcome [All]
-* Action items from previous meeting [All]
+* Welcome [all]
+* Action items from previous meeting [all]
   * Provide release of your component for the Theia Community Release [all]
   * Update CDT.cloud → CDT Cloud where applicable [all]
   * CDT Cloud website/readme update, logo, etc. [Philip]
