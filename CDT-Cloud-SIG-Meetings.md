@@ -23,6 +23,11 @@ The next meetings are:
 
 ### April 17, 2023
 
+* Welcome [All]
+* Action items from previous meeting [All]
+  * Provide release of your component for the Theia Community Release [all]
+  * Update CDT.cloud → CDT Cloud where applicable [all]
+  * CDT Cloud website/readme update, logo, etc. [Philip]
 * CDT Cloud Update [Philip]
 * Updates on components
   * CDT Cloud Blueprint [Stefan]
@@ -31,8 +36,6 @@ The next meetings are:
   * VS Code Memory Inspector [Rob]
   * VS Code Clangd Multi-project [Philip]
 * Marketing [Jonas]
-* Action items of previous meeting
-  * Provide release of your component for the Theia Community Release [all]
-  * Update CDT.cloud → CDT Cloud where applicable [all]
-  * CDT Cloud website/readme update, logo, etc. [Philip]
 * Feedback, Ideas, Discussions
+* AoB
+* Confirm next meeting
