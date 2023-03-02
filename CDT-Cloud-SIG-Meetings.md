@@ -39,5 +39,6 @@ The next meetings are:
 * Feedback, Ideas, Discussions
   * Multi-core debugging [Jonah]
 * AoB
+  * All committers should enable two-factor authentication on Github
 * Confirm next meeting
 * New actions log
