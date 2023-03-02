@@ -37,6 +37,7 @@ The next meetings are:
   * VS Code Clangd Multi-project [Philip]
 * Marketing [Jonas]
 * Feedback, Ideas, Discussions
+  * Mutli-core debugging [Jonah]
 * AoB
 * Confirm next meeting
 * New actions log
