@@ -38,6 +38,7 @@ The next meetings are:
 * Marketing [Jonas]
 * Feedback, Ideas, Discussions
   * Multi-core debugging [Jonah]
+  * Remote (Websocket) Debug Adapter [Rob]
 * AoB
   * All committers should enable two-factor authentication on Github
 * Confirm next meeting
