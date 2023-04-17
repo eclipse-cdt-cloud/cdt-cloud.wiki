@@ -31,6 +31,7 @@ The next meetings are:
   * CDT Cloud website/readme update, logo, etc. [Philip]
   * Share link to EclipseCon talk around CDT.Cloud [Philip]
   * Plan Memory Inspector work with CDT.Cloud project leads [Rob]
+    * [Memory Inspector Issues](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector/issues)
 * CDT Cloud Update [Philip]
 * Component Updates
   * CDT Cloud Blueprint [Stefan]
@@ -39,11 +40,13 @@ The next meetings are:
     * There is a trickle of bug fixes being applied and the main new feature added was discussed at the last meeting IIRC - [Support configuration when in Server Mode #227](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter/issues/227)
     * cdt-gdb-adapter also contributed a new version for latest Theia/cdt-cloud blueprint in [Add cdt-gdb-adapter version for Theia 1.34 #397](https://github.com/eclipse-theia/theia-website/pull/397) - thanks Philip for putting that together.
   * VS Code Memory Inspector [Rob]
+    * [Variables and Variable Decorations](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector/pull/16) - @colin-grant-work
   * VS Code Clangd Multi-project [Philip]
 * Marketing [Jonas]
 * Feedback, Ideas, Discussions
   * Multi-core debugging [Jonah]
   * Remote (Websocket) Debug Adapter [Rob]
+    * https://github.com/thegecko/vscode-websocket-adapter
 * AoB
   * All committers should enable two-factor authentication on Github
 * Confirm next meeting
