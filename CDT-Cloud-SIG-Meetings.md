@@ -24,12 +24,15 @@ The next meetings are:
 ### April 17, 2023
 
 * Welcome [all]
+* Introduction to new format and feedback [Rob]
 * Action items from previous meeting [all]
   * Provide release of your component for the Theia Community Release [all]
   * Update CDT.cloud → CDT Cloud where applicable [all]
   * CDT Cloud website/readme update, logo, etc. [Philip]
+  * Share link to EclipseCon talk around CDT.Cloud [Philip]
+  * Plan Memory Inspector work with CDT.Cloud project leads [Rob]
 * CDT Cloud Update [Philip]
-* Updates on components
+* Component Updates
   * CDT Cloud Blueprint [Stefan]
   * Trace Compass Cloud [Matthew/Bernd]
   * CDT GDB DAP Adapter and Amalgamator [Jonah]
