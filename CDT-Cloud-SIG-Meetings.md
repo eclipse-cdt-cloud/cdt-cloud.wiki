@@ -45,7 +45,7 @@ The next meetings are:
     * https://open-vsx.org/extension/EclipseSource/vscode-clangd-multi-project
 * Marketing [Jonas]
 * Feedback, Ideas, Discussions
-  * Multi-core debugging [Jonah]
+  * DEFERRED: Multi-core debugging [Jonah]
   * Remote (Websocket) Debug Adapter [Rob]
     * https://github.com/thegecko/vscode-websocket-adapter
 * AoB
