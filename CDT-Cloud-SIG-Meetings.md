@@ -28,7 +28,7 @@ The next meetings are:
 * Action items from previous meeting [all]
   * Provide release of your component for the Theia Community Release [all]
   * Update CDT.cloud → CDT Cloud where applicable [all]
-  * CDT Cloud website/readme update, logo, etc. [Philip]
+  * CDT Cloud website/readme update, logo, etc. [Philip] => https://www.youtube.com/watch?v=zDDAu2LDxSs
   * Share link to EclipseCon talk around CDT.Cloud [Philip]
   * Plan Memory Inspector work with CDT.Cloud project leads [Rob]
     * [Memory Inspector Issues](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector/issues)
