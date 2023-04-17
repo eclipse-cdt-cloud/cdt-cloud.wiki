@@ -49,6 +49,7 @@ The next meetings are:
   * Remote (Websocket) Debug Adapter [Rob]
     * https://github.com/thegecko/vscode-websocket-adapter
 * AoB
-  * All committers should enable two-factor authentication on Github
+  * VS Code day - https://learn.microsoft.com/en-us/events/learn-events/vs-code-day-2023/?WT.mc_id=devcloud-0000-cxa
 * Confirm next meeting
 * New actions log
+  * All committers should enable two-factor authentication on Github [all]
