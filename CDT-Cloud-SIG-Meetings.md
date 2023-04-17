@@ -36,6 +36,8 @@ The next meetings are:
   * CDT Cloud Blueprint [Stefan]
   * Trace Compass Cloud [Matthew/Bernd]
   * CDT GDB DAP Adapter and Amalgamator [Jonah]
+    * There is a trickle of bug fixes being applied and the main new feature added was discussed at the last meeting IIRC - [Support configuration when in Server Mode #227](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter/issues/227)
+    * cdt-gdb-adapter also contributed a new version for latest Theia/cdt-cloud blueprint in [Add cdt-gdb-adapter version for Theia 1.34 #397](https://github.com/eclipse-theia/theia-website/pull/397) - thanks Philip for putting that together.
   * VS Code Memory Inspector [Rob]
   * VS Code Clangd Multi-project [Philip]
 * Marketing [Jonas]
