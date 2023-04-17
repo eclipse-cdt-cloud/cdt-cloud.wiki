@@ -42,6 +42,7 @@ The next meetings are:
   * VS Code Memory Inspector [Rob]
     * [Variables and Variable Decorations](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector/pull/16) - @colin-grant-work
   * VS Code Clangd Multi-project [Philip]
+    * https://open-vsx.org/extension/EclipseSource/vscode-clangd-multi-project
 * Marketing [Jonas]
 * Feedback, Ideas, Discussions
   * Multi-core debugging [Jonah]
