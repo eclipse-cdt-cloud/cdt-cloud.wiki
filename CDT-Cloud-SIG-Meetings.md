@@ -21,6 +21,28 @@ The next meetings are:
 
 ## Agenda
 
+### May 15, 2023
+
+* Welcome [all]
+* Action items from previous meeting [all]
+  * All committers should enable two-factor authentication on Github [all]
+* CDT Cloud Update [Philip]
+* Component Updates
+  * CDT Cloud Blueprint [Stefan]
+  * Trace Compass Cloud [Matthew/Bernd]
+  * CDT GDB DAP Adapter and Amalgamator [Jonah]
+  * VS Code Memory Inspector [Rob]
+  * VS Code Clangd Multi-project [Philip]
+* Marketing [Jonas]
+* Feedback, Ideas, Discussions
+  * Multi-core debugging [Jonah]
+  * Interest in [Live Collaboration in Theia](https://github.com/eclipse-theia/theia/issues/2842) [Rob]
+* AoB
+  * [VS Code day](https://learn.microsoft.com/en-us/events/learn-events/vs-code-day-2023/?WT.mc_id=devcloud-0000-cxa)
+* Confirm next meeting
+* New actions log
+  * All committers should enable two-factor authentication on Github [all]
+
 ### April 17, 2023
 
 * Welcome [all]
