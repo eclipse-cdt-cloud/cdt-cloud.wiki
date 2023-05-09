@@ -70,6 +70,7 @@ The next meetings are:
   * DEFERRED: Multi-core debugging [Jonah]
   * Remote (Websocket) Debug Adapter [Rob]
     * https://github.com/eclipse-cdt-cloud/vscode-websocket-adapter
+  * Common infrastructure for a project concept [Philip]
 * AoB
   * [VS Code day](https://learn.microsoft.com/en-us/events/learn-events/vs-code-day-2023/?WT.mc_id=devcloud-0000-cxa)
 * Confirm next meeting
