@@ -42,6 +42,9 @@ The next meetings are:
 * AoB
 * Confirm next meeting
 * New actions log
+  * Ask about clangd advantages and send to Jonas [Jonah]
+  * Initiate gathering of requirements and use cases for multi-core debug [Philip] (interested: Rob, Mark, Kostiantyn, Jonah)
+  * Initiate discussion about a project format [Jonah] (interested: Rob, Stefan, Philip)
 
 ### April 17, 2023
 
