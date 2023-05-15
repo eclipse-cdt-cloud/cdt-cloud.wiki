@@ -38,10 +38,8 @@ The next meetings are:
   * Multi-core debugging [Jonah]
   * Interest in [Live Collaboration in Theia](https://github.com/eclipse-theia/theia/issues/2842) [Rob]
 * AoB
-  * [VS Code day](https://learn.microsoft.com/en-us/events/learn-events/vs-code-day-2023/?WT.mc_id=devcloud-0000-cxa)
 * Confirm next meeting
 * New actions log
-  * All committers should enable two-factor authentication on Github [all]
 
 ### April 17, 2023
 
