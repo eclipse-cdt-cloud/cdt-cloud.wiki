@@ -32,6 +32,7 @@ The next meetings are:
   * Trace Compass Cloud [Matthew/Bernd]
   * CDT GDB DAP Adapter and Amalgamator [Jonah]
   * VS Code Memory Inspector [Rob]
+  * Remote (WebSocket) Debug Adapter [Rob]
   * VS Code Clangd Multi-project [Philip]
 * Marketing [Jonas]
 * Feedback, Ideas, Discussions
