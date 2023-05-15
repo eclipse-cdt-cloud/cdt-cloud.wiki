@@ -38,6 +38,7 @@ The next meetings are:
 * Feedback, Ideas, Discussions
   * Multi-core debugging [Jonah]
   * Interest in [Live Collaboration in Theia](https://github.com/eclipse-theia/theia/issues/2842) [Rob]
+  * Common infrastructure for a project concept [Philip]
 * AoB
 * Confirm next meeting
 * New actions log
