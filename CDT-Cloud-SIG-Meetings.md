@@ -27,7 +27,7 @@ The next meetings are:
 * Action items from previous meeting [all]
   * Ask about clangd advantages and send to Jonas [Jonah]
   * Done: Initiate discussion about a project format [Jonah] (interested: Rob, Stefan, Philip) - [Mailing List Post](https://www.eclipse.org/lists/cdt-cloud-dev/msg00039.html)
-  * Open: Initiate gathering of requirements and use cases for multi-core debug [Philip] (interested: Rob, Mark, Kostiantyn, Jonah)
+  * Started: Initiate gathering of requirements and use cases for multi-core debug [Philip] (interested: Rob, Mark, Kostiantyn, Jonah)
 * CDT Cloud Update [Philip]
 * Component Updates
   * CDT Cloud Blueprint [Stefan]
@@ -43,7 +43,6 @@ The next meetings are:
   * SIG and CDT Cloud Project [Jonas]
 * Confirm next meeting
 * New actions log
-  * Initiate gathering of requirements and use cases for multi-core debug [Philip] (interested: Rob, Mark, Kostiantyn, Jonah)
 
 ### May 15, 2023
 
