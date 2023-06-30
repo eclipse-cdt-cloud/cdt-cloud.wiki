@@ -1,7 +1,7 @@
 ## Purpose
 
 Connect with the people behind CDT Cloud in one of our virtual CDT Cloud community meetings.
-In these meetings, we discuss the status of all CDT Cloud projects and embedded SIG initiatives, coordinate tasks, and exchange ideas.
+In these meetings, we discuss the status of all CDT Cloud projects and initiatives, coordinate tasks, and exchange ideas.
 These meetings are open to everyone interested in CDT Cloud! Feel free to join!
 
 ## Upcoming dates and connection details
