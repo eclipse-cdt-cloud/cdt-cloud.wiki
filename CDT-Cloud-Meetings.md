@@ -9,9 +9,6 @@ These meetings are open to everyone interested in CDT Cloud! Feel free to join!
 We meet every month on the third Monday at 15:00 Central European Time.
 The next meetings are:
 
-  * Monday, April 17, 2023 · 15:00 – 16:00 · <https://meet.google.com/fyw-gpev-ujs>
-  * Monday, May 15, 2023 · 15:00 – 16:00 · <https://meet.google.com/fyw-gpev-ujs>
-  * Monday, June 19, 2023 · 15:00 – 16:00 · <https://meet.google.com/fyw-gpev-ujs>
   * Monday, July 17, 2023 · 15:00 – 16:00 · <https://meet.google.com/fyw-gpev-ujs>
   * Monday, August 21, 2023 · 15:00 – 16:00 · <https://meet.google.com/fyw-gpev-ujs>
   * Monday, September 18, 2023 · 15:00 – 16:00 · <https://meet.google.com/fyw-gpev-ujs>
@@ -20,6 +17,29 @@ The next meetings are:
   * Monday, December 18, 2023 · 15:00 – 16:00 · <https://meet.google.com/fyw-gpev-ujs>
 
 ## Agenda
+
+### July 17, 2023
+
+* Welcome [all]
+* Action items from previous meeting [all]
+  * Ask about clangd advantages and send to Jonas [Jonah]
+  * Done: Initiate discussion about a project format [Jonah] (interested: Rob, Stefan, Philip) - [Mailing List Post](https://www.eclipse.org/lists/cdt-cloud-dev/msg00039.html)
+  * Started: Initiate gathering of requirements and use cases for multi-core debug [Philip] (interested: Rob, Mark, Kostiantyn, Jonah)
+* CDT Cloud Update [Philip]
+* Component Updates
+  * CDT Cloud Blueprint [Stefan]
+  * Trace Compass Cloud [Matthew/Bernd]
+  * CDT GDB DAP Adapter and Amalgamator [Jonah]
+  * VS Code Memory Inspector [Rob]
+  * Remote (WebSocket) Debug Adapter [Rob]
+  * VS Code Clangd Multi-project [Philip]
+* Marketing [Jonas]
+* Feedback, Ideas, Discussions
+  * Interest in new debug initiatives [Rob]
+* AoB
+  * SIG and CDT Cloud Project [Jonas]
+* Confirm next meeting
+* New actions log
 
 ### June 19, 2023
 
