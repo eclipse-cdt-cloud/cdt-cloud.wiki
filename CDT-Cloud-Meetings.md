@@ -32,7 +32,7 @@ The next meetings are:
   * VS Code Clangd Multi-project [Philip]
 * Marketing [Jonas]
 * Feedback, Ideas, Discussions
-  * Interest in new debug initiatives [Rob]
+  * [Interest in new debug initiatives](https://docs.google.com/spreadsheets/d/1AB8HOhqYceSVJFVGGJELPpQFX8miGMCSywpM7rAyrDo/edit?usp=sharing) [Rob]
 * AoB
   * SIG and CDT Cloud Project [Jonas]
 * Confirm next meeting
