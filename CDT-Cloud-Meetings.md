@@ -33,6 +33,7 @@ The next meetings are:
 * Marketing [Jonas]
 * Feedback, Ideas, Discussions
   * [Interest in new debug initiatives](https://docs.google.com/spreadsheets/d/1AB8HOhqYceSVJFVGGJELPpQFX8miGMCSywpM7rAyrDo/edit?usp=sharing) [Rob]
+  * Multi-core debugging: we've received first input on requirements, but feel free to send in yours directly to Philip
 * AoB
   * SIG and CDT Cloud Project [Jonas]
 * Confirm next meeting
