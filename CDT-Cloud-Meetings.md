@@ -22,6 +22,7 @@ The next meetings are:
 * Welcome [all]
 * Action items from previous meeting [all]
   * Review clangd PR at https://github.com/clangd/vscode-clangd/issues/498
+  * Gathering of requirements and use cases for multi-core debug [Philip]
 * CDT Cloud Update [Philip]
 * Component Updates
   * CDT Cloud Blueprint [Stefan]
