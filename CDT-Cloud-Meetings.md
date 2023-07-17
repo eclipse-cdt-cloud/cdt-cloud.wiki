@@ -40,7 +40,7 @@ The next meetings are:
 * New actions log
   * Demo trace compass VSC Code extension [Matthew]
   * Look at new initiatives above and log your interest [All]
-  * Think about topics for CDT Cloud Day @ EclipseCon [all] https://forms.gle/6ok53yrDf1k75jtg8
+  * Think about topics for CDT Cloud Day @ EclipseCon [All] https://forms.gle/6ok53yrDf1k75jtg8
 
 ### June 19, 2023
 
