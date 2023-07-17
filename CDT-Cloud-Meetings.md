@@ -9,7 +9,6 @@ These meetings are open to everyone interested in CDT Cloud! Feel free to join!
 We meet every month on the third Monday at 15:00 Central European Time.
 The next meetings are:
 
-  * Monday, July 17, 2023 · 15:00 – 16:00 · <https://meet.google.com/fyw-gpev-ujs>
   * Monday, August 21, 2023 · 15:00 – 16:00 · <https://meet.google.com/fyw-gpev-ujs>
   * Monday, September 18, 2023 · 15:00 – 16:00 · <https://meet.google.com/fyw-gpev-ujs>
   * Monday, October 16, 2023 · 15:00 – 16:00 · <https://meet.google.com/fyw-gpev-ujs>
@@ -22,6 +21,7 @@ The next meetings are:
 
 * Welcome [all]
 * Action items from previous meeting [all]
+  * Review clangd PR at https://github.com/clangd/vscode-clangd/issues/498
 * CDT Cloud Update [Philip]
 * Component Updates
   * CDT Cloud Blueprint [Stefan]
@@ -38,6 +38,9 @@ The next meetings are:
   * SIG and CDT Cloud Project [Jonas]
 * Confirm next meeting
 * New actions log
+  * Demo trace compass VSC Code extension [Matthew]
+  * Look at new initiatives above and log your interest [All]
+  * Think about topics for CDT Cloud Day @ EclipseCon [all] https://forms.gle/6ok53yrDf1k75jtg8
 
 ### June 19, 2023
 
