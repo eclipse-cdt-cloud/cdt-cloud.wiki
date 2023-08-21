@@ -17,7 +17,7 @@ The next meetings are:
 
 ## Agenda
 
-### August 21, 2023
+### August 21, 2023 (Philip)
 
 * Welcome [all]
 * Action items from previous meeting [all]
@@ -40,7 +40,8 @@ The next meetings are:
   * SIG and CDT Cloud Project [Jonas]
 * Confirm next meeting
 * New actions log
-  * 
+  * Look at new initiatives above and log your interest [All] (pushed to next meeting)
+  * Multi-core debugging [Philip]
 
 ### July 17, 2023
 
