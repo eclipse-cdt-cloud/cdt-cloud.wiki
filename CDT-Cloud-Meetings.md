@@ -61,12 +61,8 @@ The next meetings are:
   * [Interest in new debug initiatives](https://docs.google.com/spreadsheets/d/1AB8HOhqYceSVJFVGGJELPpQFX8miGMCSywpM7rAyrDo/edit?usp=sharing) [Rob]
   * Multi-core debugging: we've received first input on requirements, but feel free to send in yours directly to Philip
 * AoB
-  * SIG and CDT Cloud Project [Jonas]
 * Confirm next meeting
 * New actions log
-  * Demo trace compass VSC Code extension [Matthew]
-  * Look at new initiatives above and log your interest [All]
-  * Think about topics for CDT Cloud Day @ EclipseCon [All] https://forms.gle/6ok53yrDf1k75jtg8
 
 ### June 19, 2023
 
