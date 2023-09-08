@@ -10,7 +10,7 @@ We meet every month on the third Monday at 15:00 Central European Time.
 The next meetings are:
 
   * Monday, September 18, 2023 · 15:00 – 16:00 · <https://meet.google.com/fyw-gpev-ujs>
-  * Monday, October 16, 2023 · 15:00 – 16:00 · <https://meet.google.com/fyw-gpev-ujs>
+  * Monday, October 23, 2023 · 15:00 – 16:00 · <https://meet.google.com/fyw-gpev-ujs>
   * Monday, November 20, 2023 · 15:00 – 16:00 · <https://meet.google.com/fyw-gpev-ujs>
   * Monday, December 18, 2023 · 15:00 – 16:00 · <https://meet.google.com/fyw-gpev-ujs>
 
