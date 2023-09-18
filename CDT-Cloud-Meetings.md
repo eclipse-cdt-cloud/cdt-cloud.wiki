@@ -19,7 +19,7 @@ The next meetings are:
 
 * Welcome [all]
 * Action items from previous meeting [all]
-  * Move subsequent meetings 1 hour back [Philip]
+  * Move subsequent meetings 1 hour back [Philip - Done]
 * Marketing [Jonas]
   * Promoting version 1.0 release! [Matthew]
 * CDT Cloud Update [Philip]
