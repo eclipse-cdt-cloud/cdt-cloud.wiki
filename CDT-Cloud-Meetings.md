@@ -17,8 +17,8 @@ The next meetings are:
 
 ### October 23, 2023 (Philip)
 
-* Welcome [all]
-* Action items from previous meeting [all]
+* Welcome [All]
+* Action items from previous meeting [All]
   * Move subsequent meetings 1 hour back [Philip - Done]
 * Marketing [Jonas]
   * Promoting version 1.0 release! [Matthew]
