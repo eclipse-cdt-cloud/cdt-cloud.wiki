@@ -16,6 +16,28 @@ The next meetings are:
 
 ## Agenda
 
+### September 18, 2023 (Rob)
+
+* Welcome [all]
+* Action items from previous meeting [all]
+  * Demo trace compass VSC Code extension [Matthew]
+  * Look at [new initiatives](https://docs.google.com/spreadsheets/d/1AB8HOhqYceSVJFVGGJELPpQFX8miGMCSywpM7rAyrDo/edit?usp=sharing) and log your interest [All]
+  * Think about topics for CDT Cloud Day @ EclipseCon [All] https://forms.gle/6ok53yrDf1k75jtg8
+* CDT Cloud Update [Philip]
+* Component Updates
+  * CDT Cloud Blueprint [Stefan]
+  * Trace Compass Cloud [Matthew/Bernd]
+  * CDT GDB DAP Adapter and Amalgamator [Jonah]
+  * VS Code Memory Inspector [Rob]
+  * Remote (WebSocket) Debug Adapter [Rob]
+  * VS Code Clangd Multi-project [Philip]
+* Marketing [Jonas]
+* Feedback, Ideas, Discussions
+* AoB
+* Confirm next meeting
+* New actions log
+
+
 ### August 21, 2023 (Philip)
 
 * Welcome [all]
