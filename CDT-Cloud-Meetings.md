@@ -15,6 +15,32 @@ The next meetings are:
 
 ## Agenda
 
+### October 23, 2023 (Philip)
+
+* Welcome [all]
+* Action items from previous meeting [all]
+  * Move subsequent meetings 1 hour back [Philip]
+* Marketing [Jonas]
+  * Promoting version 1.0 release! [Matthew]
+* CDT Cloud Update [Philip]
+* Component Updates
+  * CDT Cloud Blueprint [Stefan]
+  * Trace Compass Cloud [Matthew/Bernd]
+  * CDT GDB DAP Adapter and Amalgamator [Jonah]
+  * VS Code Memory Inspector [Rob]
+  * VS Code Clangd Multi-project [Philip]
+* New Initiatives
+  * Hardware Breakpoints [Philip]
+  * Multicore Debug [Philip?]
+  * Disassembly View [Rob]
+  * Registers View [Rob]
+  * SVD Viewer [Rob]
+* Feedback, Ideas, Discussions
+* AoB
+* Confirm next meeting
+* New actions log
+  * Move subsequent meetings 1 hour back [Philip]
+
 ### September 18, 2023 (Rob)
 
 * Welcome [all]
@@ -35,7 +61,7 @@ The next meetings are:
 * AoB
 * Confirm next meeting
 * New actions log
-
+  * Move subsequent meetings 1 hour back [Philip]
 
 ### August 21, 2023 (Philip)
 
