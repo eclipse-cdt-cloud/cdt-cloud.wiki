@@ -29,10 +29,10 @@ The next meetings are:
   * Trace Compass Cloud [Matthew/Bernd]
   * CDT GDB DAP Adapter and Amalgamator [Jonah]
   * VS Code Memory Inspector [Rob]
-  * Remote (WebSocket) Debug Adapter [Rob]
   * VS Code Clangd Multi-project [Philip]
 * Marketing [Jonas]
 * Feedback, Ideas, Discussions
+  * [New debug initiatives](https://docs.google.com/spreadsheets/d/1AB8HOhqYceSVJFVGGJELPpQFX8miGMCSywpM7rAyrDo/edit?usp=sharing) [Rob]
 * AoB
 * Confirm next meeting
 * New actions log
