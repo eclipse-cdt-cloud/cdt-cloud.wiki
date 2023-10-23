@@ -15,6 +15,34 @@ The next meetings are:
 
 ## Agenda
 
+https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint/issues/72
+
+### November 20, 2023 (Rob)
+
+* Welcome [All]
+* Action items from previous meeting [All]
+  * Create epic for collecting issues blocking a potential 1.0 release [Philip - done: https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint/issues/72]
+  * Test / doog food CDT Cloud Blueprint and give feedback in epic above [all, Hardy]
+  * Reach out to Gradle if they are interested in joining [Matthew]
+* Marketing [Jonas]
+* CDT Cloud Update [Philip]
+* Component Updates
+  * CDT Cloud Blueprint [Stefan]
+  * Trace Compass Cloud [Matthew/Bernd]
+  * CDT GDB DAP Adapter and Amalgamator [Jonah]
+  * VS Code Memory Inspector [Rob]
+  * VS Code Clangd Multi-project [Philip]
+* New Initiatives
+  * Hardware Breakpoints [Philip]
+  * Multicore Debug [Philip?]
+  * Disassembly View [Rob]
+  * Registers View [Rob]
+  * SVD Viewer [Rob]
+* Feedback, Ideas, Discussions
+* AoB
+* Confirm next meeting
+* New actions log
+
 ### October 23, 2023 (Philip)
 
 * Welcome [All]
@@ -39,7 +67,9 @@ The next meetings are:
 * AoB
 * Confirm next meeting
 * New actions log
-  * Move subsequent meetings 1 hour back [Philip]
+  * Create epic for collecting issues blocking a potential 1.0 release [Philip]
+  * Test / doog food CDT Cloud Blueprint and give feedback in epic above [all, Hardy]
+  * Reach out to Gradle if they are interested in joining [Matthew]
 
 ### September 18, 2023 (Rob)
 
