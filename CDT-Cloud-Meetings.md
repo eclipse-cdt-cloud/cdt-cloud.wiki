@@ -9,19 +9,16 @@ These meetings are open to everyone interested in CDT Cloud! Feel free to join!
 We meet every month on the third Monday at 16:00 Central European Time.
 The next meetings are:
 
-  * Monday, October 23, 2023 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
   * Monday, November 20, 2023 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
   * Monday, December 18, 2023 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
 
 ## Agenda
 
-https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint/issues/72
-
 ### November 20, 2023 (Rob)
 
 * Welcome [All]
 * Action items from previous meeting [All]
-  * Create epic for collecting issues blocking a potential 1.0 release [Philip - done: https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint/issues/72]
+  * Create epic for collecting issues blocking a potential 1.0 release [Philip - done: [Epic](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint/issues/72)]
   * Test / doog food CDT Cloud Blueprint and give feedback in epic above [all, Hardy]
   * Reach out to Gradle if they are interested in joining [Matthew]
 * Marketing [Jonas]
