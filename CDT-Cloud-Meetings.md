@@ -36,6 +36,7 @@ The next meetings are:
   * Registers View [Rob]
   * SVD Viewer [Rob]
 * Feedback, Ideas, Discussions
+  * Open-source alternative for the [Serial Monitor](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-serial-monitor) [Philip]
 * AoB
 * Confirm next meeting
 * New actions log
