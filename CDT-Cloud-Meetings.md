@@ -14,7 +14,7 @@ The next meetings are:
 
 ## Agenda
 
-### November 20, 2023 (Rob)
+### November 27, 2023 (Rob)
 
 * Welcome [All]
 * Action items from previous meeting [All]
