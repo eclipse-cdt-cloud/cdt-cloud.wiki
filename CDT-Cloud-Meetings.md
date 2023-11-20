@@ -7,10 +7,19 @@ These meetings are open to everyone interested in CDT Cloud! Feel free to join!
 ## Upcoming dates and connection details
 
 We meet every month on the third Monday at 16:00 Central European Time.
+You can also import the [open CDT Cloud meeting calendar](https://calendar.google.com/calendar/u/0?cid=Y184YzFkM2FmYWQ1MDEzZTNiZTNiNTg4ZTY0NGE5YWM3N2YyNGNhZTA4YmI0ZWI4NjM2NjNkYWQ2YTUyMjU1ZTU2QGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20) to get the dates into your calendar.
+
 The next meetings are:
 
   * Monday, November 27, 2023 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
   * Monday, December 18, 2023 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
+  * Monday, January 22, 2024 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
+  * Monday, February 26, 2024 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
+  * Monday, March 25, 2024 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
+  * Monday, April 22, 2024 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
+  * Monday, May 27, 2024 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
+  * Monday, June 24, 2024 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
+  * Monday, July 22, 2024 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
 
 ## Agenda
 
