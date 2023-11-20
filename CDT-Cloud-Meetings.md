@@ -7,7 +7,7 @@ These meetings are open to everyone interested in CDT Cloud! Feel free to join!
 ## Upcoming dates and connection details
 
 We meet every month on the third Monday at 16:00 Central European Time.
-You can also import the [open CDT Cloud meeting calendar](https://calendar.google.com/calendar/embed?src=c_8c1d3afad5013e3be3b588e644a9ac77f24cae08bb4eb863663dad6a52255e56%40group.calendar.google.com) ([ICS format](https://calendar.google.com/calendar/ical/c_8c1d3afad5013e3be3b588e644a9ac77f24cae08bb4eb863663dad6a52255e56%40group.calendar.google.com/public/basic.ics)) to get the dates into your calendar.
+You can also import the [open CDT Cloud meeting calendar](https://calendar.google.com/calendar/u/0?cid=Y184YzFkM2FmYWQ1MDEzZTNiZTNiNTg4ZTY0NGE5YWM3N2YyNGNhZTA4YmI0ZWI4NjM2NjNkYWQ2YTUyMjU1ZTU2QGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20) ([Web page](https://calendar.google.com/calendar/embed?src=c_8c1d3afad5013e3be3b588e644a9ac77f24cae08bb4eb863663dad6a52255e56%40group.calendar.google.com), [ICS format](https://calendar.google.com/calendar/ical/c_8c1d3afad5013e3be3b588e644a9ac77f24cae08bb4eb863663dad6a52255e56%40group.calendar.google.com/public/basic.ics)) to get the dates into your calendar.
 
 The next meetings are:
 
@@ -20,8 +20,6 @@ The next meetings are:
   * Monday, May 27, 2024 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
   * Monday, June 24, 2024 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
   * Monday, July 22, 2024 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
-
-<iframe src="https://calendar.google.com/calendar/embed?src=c_8c1d3afad5013e3be3b588e644a9ac77f24cae08bb4eb863663dad6a52255e56%40group.calendar.google.com&ctz=Europe%2FVienna" style="border: 0" width="800" height="600" frameborder="0" scrolling="no"></iframe>
 
 ## Agenda
 
