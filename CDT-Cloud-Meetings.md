@@ -11,7 +11,6 @@ You can also import the [open CDT Cloud meeting calendar](https://calendar.googl
 
 The next meetings are:
 
-  * Monday, November 27, 2023 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
   * Monday, December 18, 2023 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
   * Monday, January 22, 2024 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
   * Monday, February 26, 2024 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
@@ -20,6 +19,37 @@ The next meetings are:
   * Monday, May 27, 2024 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
   * Monday, June 24, 2024 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
   * Monday, July 22, 2024 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
+
+## Agenda
+
+### December 18, 2023 (Philip)
+
+* Welcome [All]
+* Action items from previous meeting [All]
+  * Add some real-world HW breakpoint use cases to [the VS Code issue](https://github.com/microsoft/debug-adapter-protocol/issues/445) [All]
+  * Test / dog food CDT Cloud Blueprint and give feedback in [this epic](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint/issues/72) [All, Hardy]
+  * Follow up on VS Code request for an event on call-stack change [Rob]
+  * Add initial set of issues and features to the peripheral-inspector and memory-inspector repos [Jens]
+* Marketing [Jonas]
+* CDT Cloud Update [Philip]
+* Component Updates
+  * [CDT Cloud Blueprint](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint) [Stefan]
+  * [Trace Compass Cloud](https://github.com/eclipse-cdt-cloud/vscode-trace-extension) [Matthew/Bernd]
+  * [CDT GDB DAP Adapter](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter) and [Amalgamator](https://github.com/eclipse-cdt-cloud/cdt-amalgamator) [Jonah]
+  * [VS Code Memory Inspector](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector) [Rob]
+  * [VS Code Peripheral Inspector](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector) [Rob]
+  * VS Code Clangd Multi-project [Philip]
+* New Initiatives
+  * Hardware Breakpoints [Philip]
+  * Multicore Debug [Philip?]
+  * Disassembly View [Rob]
+  * Registers View [Rob]
+  * Open-source alternative for the [Serial Monitor](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-serial-monitor) [Philip/Rob]
+* Feedback, Ideas, Discussions
+  * Rust Support?
+* AoB
+* Confirm next meeting
+* New actions log
 
 ## Agenda
 
