@@ -36,15 +36,14 @@ The next meetings are:
   * CDT Cloud Blueprint [Stefan]
   * Trace Compass Cloud [Matthew/Bernd]
   * CDT GDB DAP Adapter and Amalgamator [Jonah]
-  * VS Code Memory Inspector [Rob]
-  * VS Code Peripheral Inspector [Rob]
+  * [VS Code Memory Inspector](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector) [Rob]
   * VS Code Clangd Multi-project [Philip]
 * New Initiatives
   * Hardware Breakpoints [Philip]
   * Multicore Debug [Philip?]
   * Disassembly View [Rob]
   * Registers View [Rob]
-  * ~~SVD Viewer~~ Peripheral Inspector [Rob]
+  * ~~SVD Viewer~~ [Peripheral Inspector](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector) [Rob]
 * Feedback, Ideas, Discussions
   * Open-source alternative for the [Serial Monitor](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-serial-monitor) [Philip]
 * AoB
