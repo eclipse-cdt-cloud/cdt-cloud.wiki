@@ -28,7 +28,7 @@ The next meetings are:
 * Welcome [All]
 * Action items from previous meeting [All]
   * Create epic for collecting issues blocking a potential 1.0 release [Philip - done: [Epic](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint/issues/72)]
-  * Test / doog food CDT Cloud Blueprint and give feedback in epic above [all, Hardy]
+  * Test / dog food CDT Cloud Blueprint and give feedback in epic above [all, Hardy]
   * Reach out to Gradle if they are interested in joining [Matthew]
 * Marketing [Jonas]
 * CDT Cloud Update [Philip]
@@ -37,13 +37,14 @@ The next meetings are:
   * Trace Compass Cloud [Matthew/Bernd]
   * CDT GDB DAP Adapter and Amalgamator [Jonah]
   * VS Code Memory Inspector [Rob]
+  * VS Code Peripheral Inspector [Rob]
   * VS Code Clangd Multi-project [Philip]
 * New Initiatives
   * Hardware Breakpoints [Philip]
   * Multicore Debug [Philip?]
   * Disassembly View [Rob]
   * Registers View [Rob]
-  * SVD Viewer [Rob]
+  * ~~SVD Viewer~~ Peripheral Inspector [Rob]
 * Feedback, Ideas, Discussions
   * Open-source alternative for the [Serial Monitor](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-serial-monitor) [Philip]
 * AoB
