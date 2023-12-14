@@ -46,7 +46,7 @@ The next meetings are:
   * Multicore Debug [Philip?]
   * Disassembly View [Rob]
     * [Rob] No update
-  * Registers View [Rob - ]
+  * Registers View [Rob]
     * [Rob] We are looking into potentially OSS'ing a generic extension
   * Open-source alternative for the [Serial Monitor](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-serial-monitor [Philip/Rob]
     * [Rob] We are still looking into OSS'ing our monitor
