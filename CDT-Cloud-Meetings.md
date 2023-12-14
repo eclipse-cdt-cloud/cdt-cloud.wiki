@@ -29,6 +29,8 @@ The next meetings are:
   * Add some real-world HW breakpoint use cases to [the VS Code issue](https://github.com/microsoft/debug-adapter-protocol/issues/445) [All]
   * Test / dog food CDT Cloud Blueprint and give feedback in [this epic](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint/issues/72) [All, Hardy]
   * Follow up on VS Code request for an event on call-stack change [Rob]
+    * [Rob] I was unable to find this, does anyone know where it lives?
+    * [Rob] On this topic, I raised a common debug contribution point request here: https://github.com/microsoft/vscode/issues/200880
   * Add initial set of issues and features to the peripheral-inspector and memory-inspector repos [Jens]
 * Marketing [Jonas]
 * CDT Cloud Update [Philip]
@@ -42,9 +44,12 @@ The next meetings are:
 * New Initiatives
   * Hardware Breakpoints [Philip]
   * Multicore Debug [Philip?]
-  * Disassembly View [Rob - no update]
-  * Registers View [Rob - looking into a generic extension]
-  * Open-source alternative for the [Serial Monitor](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-serial-monitor) [Philip/Rob - looking to OSS our monitor]
+  * Disassembly View [Rob]
+    * [Rob] No update
+  * Registers View [Rob - ]
+    * [Rob] We are looking into potentially OSS'ing a generic extension
+  * Open-source alternative for the [Serial Monitor](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-serial-monitor [Philip/Rob]
+    * [Rob] We are still looking into OSS'ing our monitor
 * Feedback, Ideas, Discussions
   * Rust Support?
 * AoB
