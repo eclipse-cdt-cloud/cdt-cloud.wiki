@@ -22,6 +22,36 @@ The next meetings are:
 
 ## Agenda
 
+### January 22, 2024 (Rob)
+
+* Welcome [All]
+* Action items from previous meeting [All]
+  * Add some real-world HW breakpoint use cases to [the VS Code issue](https://github.com/microsoft/debug-adapter-protocol/issues/445) [All]
+  * Test / dog food CDT Cloud Blueprint and give feedback in [this epic](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint/issues/72) [All, Hardy]
+  * Follow up on VS Code request for an event on call-stack change [Rob]
+    * [Rob] I was unable to find this, does anyone know where it lives?
+    * [Rob] On this topic, I raised a common debug contribution point request here: https://github.com/microsoft/vscode/issues/200880
+  * Add initial set of issues and features to the peripheral-inspector repos [Jens]
+* Marketing [Jonas]
+* CDT Cloud Update [Philip]
+* Component Updates
+  * [CDT Cloud Blueprint](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint) [Stefan]
+  * [Trace Compass Cloud](https://github.com/eclipse-cdt-cloud/vscode-trace-extension) [Matthew/Bernd]
+  * [CDT GDB DAP Adapter](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter) and [Amalgamator](https://github.com/eclipse-cdt-cloud/cdt-amalgamator) [Jonah]
+  * [VS Code Memory Inspector](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector) [Jens]
+  * [VS Code Peripheral Inspector](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector) [Jens]
+  * VS Code Clangd Multi-project [Philip]
+* New Initiatives
+  * Hardware Breakpoints [Philip]
+  * Multicore Debug [Philip?]
+  * Disassembly View [Rob]
+  * Registers View [Rob]
+  * Open-source alternative for the [Serial Monitor](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-serial-monitor [Philip/Rob]
+* Feedback, Ideas, Discussions
+* AoB
+* Confirm next meeting
+* New actions log
+
 ### December 18, 2023 (Philip)
 
 * Welcome [All]
@@ -55,8 +85,6 @@ The next meetings are:
 * AoB
 * Confirm next meeting
 * New actions log
-
-## Agenda
 
 ### November 27, 2023 (Rob)
 
