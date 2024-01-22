@@ -29,7 +29,7 @@ The next meetings are:
       * https://github.com/microsoft/debug-adapter-protocol/issues/454
       * https://github.com/microsoft/debug-adapter-protocol/issues/455
   * Create VS Code request for an event on call-stack change (including state) [Jonah]
-  * Add PR to [REPO REQUIRED]() to advertise new components
+  * Add PR to [cdt-cloud](https://eclipse.dev/cdt-cloud) to advertise new components
     * [VS Code Memory Inspector](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector) [Jens/Rob]
     * [VS Code Peripheral Inspector](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector) [Jens/Rob]
     * [VS Code Clangd Multi-project](https://github.com/eclipse-cdt-cloud/vscode-clangd) [Philip]
