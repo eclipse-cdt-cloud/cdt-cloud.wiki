@@ -31,7 +31,7 @@ The next meetings are:
   * Follow up on VS Code request for an event on call-stack change [Rob]
     * [Rob] I was unable to find this, does anyone know where it lives?
     * [Rob] On this topic, I raised a common debug contribution point request here: https://github.com/microsoft/vscode/issues/200880
-  * Add initial set of issues and features to the peripheral-inspector repos [Jens]
+  * Add initial set of issues and features to the [peripheral-inspector](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector) repos [Jens]
 * Marketing [Jonas]
 * CDT Cloud Update [Philip]
 * Component Updates
@@ -44,7 +44,7 @@ The next meetings are:
 * New Initiatives
   * Hardware Breakpoints [Philip]
   * Multicore Debug [Philip?]
-  * Disassembly View [Rob]
+  * Disassembly View [Rob] - https://github.com/microsoft/vscode/issues/200880
   * Registers View [Rob]
   * Open-source alternative for the [Serial Monitor](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-serial-monitor [Philip/Rob]
 * Feedback, Ideas, Discussions
