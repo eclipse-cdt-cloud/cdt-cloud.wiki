@@ -48,7 +48,7 @@ The next meetings are:
   * Hardware Breakpoints [Philip]
   * Multicore Debug [Philip?]
   * Disassembly View [Rob] - https://github.com/microsoft/vscode/issues/200880
-  * Registers View [Rob]
+  * Registers View (compare/contrast with peripheral inspector) [Rob]
   * Open-source alternative for the [Serial Monitor](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-serial-monitor) [Philip/Rob]
 * Feedback, Ideas, Discussions
   * [vscode-clangd](https://github.com/clangd/vscode-clangd) support for custom LSPs [Rob]
