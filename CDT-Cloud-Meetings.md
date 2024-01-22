@@ -52,7 +52,7 @@ The next meetings are:
   * Open-source alternative for the [Serial Monitor](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-serial-monitor) [Philip/Rob]
 * Feedback, Ideas, Discussions
   * [vscode-clangd](https://github.com/clangd/vscode-clangd) support for custom LSPs [Rob]
-  * [New contribution proposal for CDT Cloud. Trace-event-logger](https://github.com/eclipse-cdt-cloud/cdt-cloud/discussions/37) [Matthew]
+  * [New contribution proposal - trace-event-logger](https://github.com/eclipse-cdt-cloud/cdt-cloud/discussions/37) [Matthew]
 * AoB
 * Confirm next meeting
 * New actions log
