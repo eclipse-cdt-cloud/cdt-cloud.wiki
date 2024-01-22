@@ -82,7 +82,7 @@ The next meetings are:
     * [Rob] No update
   * Registers View [Rob]
     * [Rob] We are looking into potentially OSS'ing a generic extension
-  * Open-source alternative for the [Serial Monitor](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-serial-monitor [Philip/Rob]
+  * Open-source alternative for the [Serial Monitor](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-serial-monitor) [Philip/Rob]
     * [Rob] We are still looking into OSS'ing our monitor
 * Feedback, Ideas, Discussions
   * Rust Support?
