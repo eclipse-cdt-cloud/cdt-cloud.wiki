@@ -27,6 +27,9 @@ The next meetings are:
 * Welcome [All]
 * Action items from previous meeting [All]
   * Add some real-world HW breakpoint use cases to [the VS Code issue](https://github.com/microsoft/debug-adapter-protocol/issues/445) [All]
+    * Microsft are requesting feedback on:
+      * https://github.com/microsoft/debug-adapter-protocol/issues/454
+      * https://github.com/microsoft/debug-adapter-protocol/issues/455
   * Test / dog food CDT Cloud Blueprint and give feedback in [this epic](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint/issues/72) [All, Hardy]
   * Follow up on VS Code request for an event on call-stack change [Rob]
     * [Rob] I was unable to find this, does anyone know where it lives?
@@ -48,6 +51,7 @@ The next meetings are:
   * Registers View [Rob]
   * Open-source alternative for the [Serial Monitor](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-serial-monitor [Philip/Rob]
 * Feedback, Ideas, Discussions
+  * [vscode-clangd](https://github.com/clangd/vscode-clangd) support for custom LSPs
 * AoB
 * Confirm next meeting
 * New actions log
