@@ -11,8 +11,6 @@ You can also import the [open CDT Cloud meeting calendar](https://calendar.googl
 
 The next meetings are:
 
-  * Monday, December 18, 2023 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
-  * Monday, January 22, 2024 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
   * Monday, February 26, 2024 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
   * Monday, March 25, 2024 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
   * Monday, April 22, 2024 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
@@ -22,12 +20,48 @@ The next meetings are:
 
 ## Agenda
 
+### February 26, 2024 (Philip)
+
+* Welcome [All]
+* Action items from previous meeting [All]
+  * Add some real-world HW breakpoint use cases to [the VS Code issue](https://github.com/microsoft/debug-adapter-protocol/issues/445) [All]
+    * Microsoft are requesting feedback on:
+      * https://github.com/microsoft/debug-adapter-protocol/issues/454
+      * https://github.com/microsoft/debug-adapter-protocol/issues/455
+  * Create VS Code request for an event on call-stack change (including state) [Jonah]
+  * Add PR to [REPO REQUIRED]() to advertise new components
+    * [VS Code Memory Inspector](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector) [Jens/Rob]
+    * [VS Code Peripheral Inspector](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector) [Jens/Rob]
+    * [VS Code Clangd Multi-project](https://github.com/eclipse-cdt-cloud/vscode-clangd) [Philip]
+* Marketing [Philip/Jonas]
+* CDT Cloud Update [Philip]
+* Component Updates
+  * [CDT Cloud Blueprint](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint) [Stefan]
+    * Test / dog food CDT Cloud Blueprint and give feedback in [this epic](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint/issues/72) [All]
+  * [Trace Compass Cloud](https://github.com/eclipse-cdt-cloud/vscode-trace-extension) [Matthew/Bernd] [Youtube video](https://www.youtube.com/watch?v=Yqgu_ysFtnw) [NodeJS Dash wrapper](https://github.com/eclipse-dash/nodejs-wrapper)
+  * [CDT GDB DAP Adapter](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter) and [Amalgamator](https://github.com/eclipse-cdt-cloud/cdt-amalgamator) [Jonah]
+  * [VS Code Memory Inspector](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector) [Jens/Rob]
+  * [VS Code Peripheral Inspector](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector) [Jens/Rob]
+  * [VS Code Clangd Multi-project](https://github.com/eclipse-cdt-cloud/vscode-clangd) [Philip]
+* New Initiatives
+  * Hardware Breakpoints [Philip]
+  * Multicore Debug [Philip]
+  * Disassembly View [Rob] - https://github.com/microsoft/vscode/issues/200880
+  * Registers View (compare/contrast with peripheral inspector) [Rob]
+  * Open-source alternative for the [Serial Monitor](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-serial-monitor) [Rob]
+* Feedback, Ideas, Discussions
+  * [vscode-clangd](https://github.com/clangd/vscode-clangd) support for custom LSPs [Rob]
+  * [New contribution proposal - trace-event-logger](https://github.com/eclipse-cdt-cloud/cdt-cloud/discussions/37) [Matthew]
+* AoB
+* Confirm next meeting
+* New actions log
+
 ### January 22, 2024 (Rob)
 
 * Welcome [All]
 * Action items from previous meeting [All]
   * Add some real-world HW breakpoint use cases to [the VS Code issue](https://github.com/microsoft/debug-adapter-protocol/issues/445) [All]
-    * Microsft are requesting feedback on:
+    * Microsoft are requesting feedback on:
       * https://github.com/microsoft/debug-adapter-protocol/issues/454
       * https://github.com/microsoft/debug-adapter-protocol/issues/455
   * Test / dog food CDT Cloud Blueprint and give feedback in [this epic](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint/issues/72) [All, Hardy]
