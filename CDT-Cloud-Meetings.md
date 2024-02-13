@@ -45,6 +45,7 @@ The next meetings are:
   * NEW! [VS Code Serial Monitor](https://github.com/eclipse-cdt-cloud/vscode-serial-monitor) [Jens/Rob]
   * [VS Code Clangd Multi-project](https://github.com/eclipse-cdt-cloud/vscode-clangd) [Philip]
 * New Initiatives
+  * Common way to deliver binaries alongside Theia / VS Code extensions [Kostiantyn]
   * Hardware Breakpoints [Philip]
   * Registers View (compare/contrast with peripheral inspector) [Rob]
   * Multicore Debug? [Philip]
