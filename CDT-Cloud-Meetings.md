@@ -44,7 +44,7 @@ The next meetings are:
     * Working on vscode extension part forwarding... eventually vscode extension will overtake theia. but not today [patch](https://github.com/eclipse-cdt-cloud/theia-trace-extension/pull/1043)
     * Rebase on latest theia in progress (no patch yet)
     * VSCode Plug-in in Open-VSX!
-    * Working on releases of the trace components to NPM (viewer)[https://open-vsx.org/extension/eclipse-cdt/vscode-trace-extension] (server control)[https://open-vsx.org/extension/eclipse-cdt/vscode-trace-server]
+    * Working on releases of the trace components to NPM [viewer](https://open-vsx.org/extension/eclipse-cdt/vscode-trace-extension) [server control](https://open-vsx.org/extension/eclipse-cdt/vscode-trace-server)
     * MAJOR callstack improvements coming soon. Call for help wrt new features if anyone is interested in getting them faster, e.g.:
       * Flame Graph
       * Selection Flame Graph
