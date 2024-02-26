@@ -35,6 +35,7 @@ The next meetings are:
     * [VS Code Clangd Multi-project](https://github.com/eclipse-cdt-cloud/vscode-clangd) [Philip]
 * Marketing [Philip/Jonas]
 * CDT Cloud Update [Philip]
+  * eclipse-cdt-cloud namespace / publisher for open-vsx.org and VS Code Marketplace (see [helpdesk issue](https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues/4341))
 * Component Updates
   * [CDT Cloud Blueprint](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint) [Stefan]
     * Test / dog food CDT Cloud Blueprint and give feedback in [this epic](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint/issues/72) [All]
