@@ -39,6 +39,13 @@ The next meetings are:
   * [CDT Cloud Blueprint](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint) [Stefan]
     * Test / dog food CDT Cloud Blueprint and give feedback in [this epic](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint/issues/72) [All]
   * [Trace Compass Cloud](https://github.com/eclipse-cdt-cloud/vscode-trace-extension) [Matthew/Bernd] [NodeJS Dash wrapper](https://github.com/eclipse-dash/nodejs-wrapper)
+    * Move to github
+    * Working on reconnect for VSCode... eventually vscode extension will overtake theia. but not today
+    * Rebase on latest theia in progress
+    * MAJOR callstack improvements coming soon. Call for help wrt new features if anyone is interested in getting them faster, e.g.:
+      * Flame Graph
+      * Selection Flame Graph
+      * Weighted Tree
   * [CDT GDB DAP Adapter](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter) and [Amalgamator](https://github.com/eclipse-cdt-cloud/cdt-amalgamator) [Jonah]
   * [VS Code Memory Inspector](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector) [Jens/Rob]
   * [VS Code Peripheral Inspector](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector) [Jens/Rob]
