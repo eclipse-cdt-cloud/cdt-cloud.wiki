@@ -20,6 +20,38 @@ The next meetings are:
 
 ## Agenda
 
+### March 25, 2024 (Rob)
+
+* Welcome [All]
+* Action items from previous meeting [All]
+  * Create VS Code request for an event on call-stack change (including state) [Jonah]
+  * Add PR to [cdt-cloud](https://eclipse.dev/cdt-cloud) to advertise new components
+    * [VS Code Memory Inspector](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector) [Jens/Rob]
+    * [VS Code Peripheral Inspector](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector) [Jens/Rob]
+    * [VS Code Clangd Multi-project](https://github.com/eclipse-cdt-cloud/vscode-clangd) [Philip]
+* Marketing [Philip/Jonas]
+* CDT Cloud Update [Philip]
+* Component Updates
+  * [CDT Cloud Blueprint](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint) [Stefan]
+    * Test / dog food CDT Cloud Blueprint and give feedback in [this epic](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint/issues/72) [All]
+  * [Trace Compass Cloud](https://github.com/eclipse-cdt-cloud/vscode-trace-extension) [Matthew/Bernd]
+  * [CDT GDB DAP Adapter](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter) and [Amalgamator](https://github.com/eclipse-cdt-cloud/cdt-amalgamator) [Jonah]
+  * [VS Code Memory Inspector](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector) [Jens/Rob]
+  * [VS Code Peripheral Inspector](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector) [Jens/Rob]
+  * [VS Code Serial Monitor](https://github.com/eclipse-cdt-cloud/vscode-serial-monitor) [Jens/Rob]
+  * [VS Code Clangd Multi-project](https://github.com/eclipse-cdt-cloud/vscode-clangd) [Philip]
+* New Initiatives
+  * Hardware Breakpoints [Philip]
+    * Evaluate current support together with a proof-of-concept gdb-dap and Theia implementation? [Asim, Mark]
+  * Registers View (compare/contrast with peripheral inspector) [Rob]
+  * Multicore Debug? [Philip]
+  * Disassembly View? [Rob] - https://github.com/microsoft/vscode/issues/200880
+* Feedback, Ideas, Discussions
+  * [vscode-clangd](https://github.com/clangd/vscode-clangd) support for custom LSPs [Rob]
+* AoB
+* Confirm next meeting
+* New actions log
+
 ### February 26, 2024 (Philip)
 
 * Welcome [All]
