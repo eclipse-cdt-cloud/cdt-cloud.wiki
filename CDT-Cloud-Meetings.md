@@ -40,7 +40,7 @@ The next meetings are:
 * New Initiatives
   * Hardware Breakpoints [Philip]
     * Evaluate current support together with a proof-of-concept gdb-dap and Theia implementation? [Asim, Mark]
-  * Registers View (compare/contrast with peripheral inspector) [Rob]
+  * Registers View (compare/contrast with peripheral inspector) [Jens]
   * Multicore Debug? [Philip]
   * Disassembly View? [Rob] - https://github.com/microsoft/vscode/issues/200880
 * Feedback, Ideas, Discussions
