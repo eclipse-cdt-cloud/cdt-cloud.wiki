@@ -64,8 +64,6 @@ The next meetings are:
 * CDT Cloud Update [Philip]
 * Component Updates
   * [CDT Cloud Blueprint](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint) [Stefan]
-    * Test / dog food CDT Cloud Blueprint and give feedback in [this epic](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint/issues/72) [All]
-    * Discussion if and when to change branding to CDT Cloud IDE
   * [Trace Compass Cloud](https://github.com/eclipse-cdt-cloud/vscode-trace-extension) [Matthew/Bernd]
   * [CDT GDB DAP Adapter](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter) and [Amalgamator](https://github.com/eclipse-cdt-cloud/cdt-amalgamator) [Jonah]
   * [VS Code Memory Inspector](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector) [Jens/Rob]
