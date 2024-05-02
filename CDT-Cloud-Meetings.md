@@ -24,6 +24,8 @@ The next meetings are:
 * Welcome [All]
 * Action items from previous meeting [All]
   * Create VS Code request for an event on call-stack change (including state) [Jonah]
+* News
+  * [VS Code Breakpoint Mode](https://code.visualstudio.com/updates/v1_87#_debug)
 * Marketing [Philip/Jonas]
 * CDT Cloud Update [Philip]
 * Component Updates
