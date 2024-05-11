@@ -27,6 +27,7 @@ The next meetings are:
 * News
   * [VS Code Breakpoint Mode (February 2024)](https://code.visualstudio.com/updates/v1_87#_debug)
   * [VS Code debugFocus API (insiders)](https://github.com/microsoft/vscode/pull/212190)
+  * [VS Code debug view proposals](https://github.com/microsoft/vscode/issues/200880)
 * Marketing [Philip/Jonas]
 * CDT Cloud Update [Philip]
 * Component Updates
