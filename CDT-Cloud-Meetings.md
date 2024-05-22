@@ -22,8 +22,10 @@ The next meetings are:
 ### May 27, 2024 (Rob)
 
 * Welcome [All]
-* Action items from previous meeting [All]
+  * New attendee introductions
+* Action items from previous meetings [All]
   * Create VS Code request for an event on call-stack change (including state) [Jonah]
+  * Fix API exposure in [eclipse-cdt-cloud/vscode-clangd](https://github.com/eclipse-cdt-cloud/vscode-clangd/issues/7) [Philip]
 * News
   * [VS Code Breakpoint Mode (February 2024)](https://code.visualstudio.com/updates/v1_87#_debug)
   * [VS Code debugFocus API (insiders)](https://github.com/microsoft/vscode/pull/212190)
@@ -38,15 +40,15 @@ The next meetings are:
   * [VS Code Peripheral Inspector](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector) [Jens/Rob]
   * [VS Code Serial Monitor](https://github.com/eclipse-cdt-cloud/vscode-serial-monitor) [Jens/Rob]
   * [VS Code Clangd Multi-project](https://github.com/eclipse-cdt-cloud/vscode-clangd) [Philip]
-* New Initiatives
+* New Initiatives & Ideas
   * Hardware Breakpoints [Philip]
     * Evaluate current support together with a proof-of-concept gdb-dap and Theia implementation? [Asim, Mark]
   * Registers View (compare/contrast with peripheral inspector) [Jens]
   * Multicore Debug? [Philip]
-  * Disassembly View? [Rob] - https://github.com/microsoft/vscode/issues/200880
-* Feedback, Ideas, Discussions
-  * [vscode-clangd](https://github.com/clangd/vscode-clangd) support for custom LSPs [Rob]
+  * Custom Disassembly View? [Rob] - https://github.com/microsoft/vscode/issues/200880
+  * Debug Context state & events to synchronise disparate views and adapter across a session [Rob]
 * AoB
+  * Amalgamater knowledge in extensions?
 * Confirm next meeting
 * New actions log
 
