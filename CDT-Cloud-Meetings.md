@@ -45,10 +45,10 @@ The next meetings are:
     * Evaluate current support together with a proof-of-concept gdb-dap and Theia implementation? [Asim, Mark]
   * Registers View (compare/contrast with peripheral inspector) [Jens]
   * Multicore Debug? [Philip]
-  * Custom Disassembly View? [Rob] - https://github.com/microsoft/vscode/issues/200880
   * Debug Context state & events to synchronise disparate views and adapter across a session [Rob]
+  * Custom Disassembly View? [Rob] - https://github.com/microsoft/vscode/issues/200880
 * AoB
-  * Amalgamater knowledge in extensions?
+  * Amalgamater knowledge in extensions? [Rob]
 * Confirm next meeting
 * New actions log
 
