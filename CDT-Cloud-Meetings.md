@@ -17,6 +17,35 @@ The next meetings are:
 
 ## Agenda
 
+### July 22, 2024 (Philip)
+
+* Welcome [All]
+  * New attendee introductions
+* Action items from previous meetings [All]
+  * Fix API exposure in [eclipse-cdt-cloud/vscode-clangd](https://github.com/eclipse-cdt-cloud/vscode-clangd/issues/7) [Philip]
+* News
+  * AST exposure API in vscode-clangd has been merged: https://github.com/clangd/vscode-clangd/pull/575
+* Marketing [Philip/Jonas]
+* CDT Cloud Update [Philip]
+* Component Updates
+  * [CDT Cloud Blueprint](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint) [Stefan]
+  * [Trace Compass Cloud](https://github.com/eclipse-cdt-cloud/vscode-trace-extension) [Matthew/Bernd]
+  * [CDT GDB DAP Adapter](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter) and [Amalgamator](https://github.com/eclipse-cdt-cloud/cdt-amalgamator) [Jonah]
+  * [VS Code Memory Inspector](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector) [Jens/Rob]
+  * [VS Code Peripheral Inspector](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector) [Jens/Rob]
+  * [VS Code Serial Monitor](https://github.com/eclipse-cdt-cloud/vscode-serial-monitor) [Jens/Rob]
+  * [VS Code Clangd Multi-project](https://github.com/eclipse-cdt-cloud/vscode-clangd) [Philip]
+* New Initiatives & Ideas
+  * Hardware Breakpoints [Philip]
+    * Evaluate current support together with a proof-of-concept gdb-dap and Theia implementation? [Asim, Mark]
+  * Registers View (compare/contrast with peripheral inspector) [Jens]
+  * Multicore Debug? [Philip]
+  * Custom Disassembly View? [Rob] - https://github.com/microsoft/vscode/issues/200880
+* AoB
+  * Amalgamater knowledge in extensions? [Rob]
+* Confirm next meeting
+* New actions log
+
 ### June 24, 2024 (Rob)
 
 * Welcome [All]
