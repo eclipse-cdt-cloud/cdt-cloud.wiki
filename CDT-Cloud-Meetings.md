@@ -26,6 +26,7 @@ The next meetings are:
 * News
   * AST exposure API in vscode-clangd has been merged: https://github.com/clangd/vscode-clangd/pull/575
 * Marketing [Philip/Jonas]
+  * Presentation at the OpenHW Group
 * CDT Cloud Update [Philip]
 * Component Updates
   * [CDT Cloud Blueprint](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint) [Stefan]
@@ -45,7 +46,7 @@ The next meetings are:
   * Multicore Debug? [Philip]
   * Custom Disassembly View? [Rob] - https://github.com/microsoft/vscode/issues/200880
 * AoB
-  * Amalgamater knowledge in extensions? [Rob]
+  * Amalgamator knowledge in extensions? [Rob]
 * Confirm next meeting
 * New actions log
 
