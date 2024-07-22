@@ -31,6 +31,7 @@ The next meetings are:
 * Component Updates
   * [CDT Cloud Blueprint](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint) [Stefan]
   * [Trace Compass Cloud](https://github.com/eclipse-cdt-cloud/vscode-trace-extension) [Matthew/Bernd]
+    * Steady march towards customizable back-end to reduce code required to make bespoke backend.
     * Bug requesting discussion: https://github.com/eclipse-cdt-cloud/theia-trace-extension/issues/1091
     * 2 Trace Compass AI projects being openned.
     * XaF will be deprecated, any users?
