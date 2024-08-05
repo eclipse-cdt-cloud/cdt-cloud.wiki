@@ -12,7 +12,7 @@ You can also import the [open CDT Cloud meeting calendar](https://calendar.googl
 The next meetings are:
 
   * Monday, July 22, 2024 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
-  * Monday, Sep 2, 2024 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
+  * Monday, September 2, 2024 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
   * Monday, September 23, 2024 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
 
 ## Agenda
