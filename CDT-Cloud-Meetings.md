@@ -27,6 +27,7 @@ The next meetings are:
   * Fix API exposure in [eclipse-cdt-cloud/vscode-clangd](https://github.com/eclipse-cdt-cloud/vscode-clangd/issues/7) [Philip]
 * News
   * Debug toolbar contribution point has been merged: https://github.com/microsoft/vscode/pull/212499
+  * Requesting multiple debug views in VS Code: https://github.com/microsoft/vscode/issues/225483
 * Marketing [Philip/Jonas]
   * Presentation at the OpenHW Group
 * CDT Cloud Update [Philip]
