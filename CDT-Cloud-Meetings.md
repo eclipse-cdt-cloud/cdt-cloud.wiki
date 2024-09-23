@@ -28,6 +28,7 @@ The next meetings are:
 * News
   * Debug toolbar contribution point has been merged: https://github.com/microsoft/vscode/pull/212499
   * Requesting multiple debug views in VS Code: https://github.com/microsoft/vscode/issues/225483
+  * Extend support for data breakpoints in VS Code API: https://github.com/microsoft/vscode/pull/226735
 * Marketing [Philip/Jonas]
   * OCX?
 * CDT Cloud Update [Philip]
