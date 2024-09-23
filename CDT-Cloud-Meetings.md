@@ -45,6 +45,7 @@ The next meetings are:
   * Registers View (compare/contrast with peripheral inspector) [Jens]
   * Multicore Debug? [Philip]
   * Custom Disassembly View? [Rob] - https://github.com/microsoft/vscode/issues/200880
+    * Split: https://github.com/microsoft/vscode/issues/227169
 * AoB
   * Amalgamator knowledge in extensions? [Rob]
 * Confirm next meeting
