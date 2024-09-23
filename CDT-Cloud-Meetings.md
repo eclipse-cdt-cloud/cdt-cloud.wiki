@@ -19,7 +19,7 @@ The next meetings are:
 
 ## Agenda
 
-### September 23, 2024 (TBC)
+### September 23, 2024 (Philip)
 
 * Welcome [All]
   * New attendee introductions
@@ -29,15 +29,11 @@ The next meetings are:
   * Debug toolbar contribution point has been merged: https://github.com/microsoft/vscode/pull/212499
   * Requesting multiple debug views in VS Code: https://github.com/microsoft/vscode/issues/225483
 * Marketing [Philip/Jonas]
-  * Presentation at the OpenHW Group
+  * OCX?
 * CDT Cloud Update [Philip]
 * Component Updates
   * [CDT Cloud Blueprint](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint) [Stefan]
   * [Trace Compass Cloud](https://github.com/eclipse-cdt-cloud/vscode-trace-extension) [Matthew/Bernd]
-    * Steady march towards customizable back-end to reduce code required to make bespoke backend. https://github.com/eclipse-cdt-cloud/theia-trace-extension/pull/1079
-    * Bug requesting discussion: https://github.com/eclipse-cdt-cloud/theia-trace-extension/issues/1091
-    * 2 Trace Compass AI projects being openned.
-    * XaF will be deprecated, any users?
   * [CDT GDB DAP Adapter](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter) and [Amalgamator](https://github.com/eclipse-cdt-cloud/cdt-amalgamator) [Jonah]
   * [VS Code Memory Inspector](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector) [Jens/Rob]
   * [VS Code Peripheral Inspector](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector) [Jens/Rob]
