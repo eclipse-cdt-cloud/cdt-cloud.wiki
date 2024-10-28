@@ -29,6 +29,7 @@ The next meetings are:
   * TheiaCon is coming up - https://www.eclipse.org/events/2024/theiacon/
 * Marketing [Philip/Jonas]
   * Should we have a CDT Cloud youtube channel?
+  * Is CDT Cloud the right name for this group? (Theia CDT? Code CDT?)
 * CDT Cloud Update [Philip]
 * Component Updates
   * [CDT Cloud Blueprint](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint) [Stefan]
