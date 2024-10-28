@@ -54,6 +54,7 @@ The next meetings are:
   * Custom Disassembly View? [Rob] - https://github.com/microsoft/vscode/issues/200880
     * Split: https://github.com/microsoft/vscode/issues/227169
   * Proposed eclipse projects for AI workgroup. Looking for interested parties.
+    * Incubation in trace compass project while we await AI WG
     * TCXA Trace Compass Extended Assistant.
     * TMLL Trace server Machine Learning Library.
     * TRAICE Tracking rt ai carbon emissions.
