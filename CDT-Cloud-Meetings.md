@@ -47,7 +47,8 @@ The next meetings are:
     * TMLL Trace server Machine Learning Library.
     * TRAICE Tracking rt ai carbon emissions.
 * AoB
-  * Amalgamator knowledge in extensions? [Rob]
+  * Amalgamator knowledge in extensions? [Rob] https://github.com/eclipse-cdt-cloud/vscode-memory-inspector/pull/133
+  * Chair
 * Confirm next meeting
 * New actions log
 
