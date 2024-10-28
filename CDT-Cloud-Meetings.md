@@ -34,6 +34,10 @@ The next meetings are:
 * Component Updates
   * [CDT Cloud Blueprint](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint) [Stefan]
   * [Trace Compass Cloud](https://github.com/eclipse-cdt-cloud/vscode-trace-extension) [Matthew/Bernd]
+    * Customisable backend from the frontend
+    * ML additions for trace compass protocol
+    * Time graph filtering
+    * Immediate usability - use the UI before data is completely loaded
   * [CDT GDB DAP Adapter](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter) and [Amalgamator](https://github.com/eclipse-cdt-cloud/cdt-amalgamator) [Jonah]
   * [VS Code Memory Inspector](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector) [Jens/Rob]
   * [VS Code Peripheral Inspector](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector) [Jens/Rob]
