@@ -25,8 +25,8 @@ The next meetings are:
 * Action items from previous meetings [All]
   * Fix API exposure in [eclipse-cdt-cloud/vscode-clangd](https://github.com/eclipse-cdt-cloud/vscode-clangd/issues/7) [Philip]
 * News
-  * Rob to add OCXConf talk links
-  * TheiaCon is coming up
+  * Rob to add OCXConf talk links - https://www.youtube.com/@EclipseFdn/videos
+  * TheiaCon is coming up - https://www.eclipse.org/events/2024/theiacon/
 * Marketing [Philip/Jonas]
   * Should we have a CDT Cloud youtube channel?
 * CDT Cloud Update [Philip]
