@@ -26,14 +26,24 @@ The next meetings are:
 * News
   * Rob to add OCXConf talk links - https://www.youtube.com/@EclipseFdn/videos
   * Philip to add TheiaCon talk links
+   * Republish talks from TheiaCon
 * Marketing [Philip/Jonas]
   * Should we have a CDT Cloud youtube channel?
+    * Add playlist, Theia Youtube Channel
   * Is CDT Cloud the right name for this group? (Theia CDT? Code CDT?)
+    * Wait for decision renaming Theia IDE and then reconsider
+  * Cross project activities of interest (permanent item)
 * CDT Cloud Update [Philip]
 * Component Updates
   * [CDT Cloud Blueprint](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint) [Stefan]
+    * CDT Cloud Blueprint 1.52 released
   * [Trace Compass Cloud](https://github.com/eclipse-cdt-cloud/vscode-trace-extension) [Matthew/Bernd]
+    * User-defined gant charts and x/y charts with minimal code modifications
+    * Backend for custom flame graphs
+    * New repo: trace-viewer-examples (2 docker examples with Theia standalone and traces)
+    * Presentation at https://www.dorsal.polymtl.ca/en/evenements/dec2024
   * [CDT GDB DAP Adapter](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter) and [Amalgamator](https://github.com/eclipse-cdt-cloud/cdt-amalgamator) [Jonah]
+     * GDB DAP: Refactoring for web deployment support
   * [VS Code Memory Inspector](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector) [Jens/Rob]
   * [VS Code Peripheral Inspector](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector) [Jens/Rob]
   * [VS Code Serial Monitor](https://github.com/eclipse-cdt-cloud/vscode-serial-monitor) [Jens/Rob]
@@ -51,9 +61,8 @@ The next meetings are:
     * TMLL Trace server Machine Learning Library.
     * TRAICE Tracking rt ai carbon emissions.
 * AoB
-  * Amalgamator knowledge in extensions? [Rob] https://github.com/eclipse-cdt-cloud/vscode-memory-inspector/pull/133
-  * Chair
 * Confirm next meeting
+  * Dec 16th
 * New actions log
 
 ### October 28, 2024 (Rob)
