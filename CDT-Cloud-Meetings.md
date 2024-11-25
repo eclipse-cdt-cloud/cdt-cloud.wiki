@@ -25,7 +25,7 @@ The next meetings are:
 * Action items from previous meetings [All]
 * News
   * Rob to add OCXConf talk links - https://www.youtube.com/@EclipseFdn/videos
-  * TheiaCon is coming up - https://www.eclipse.org/events/2024/theiacon/
+  * Philip to add TheiaCon talk links
 * Marketing [Philip/Jonas]
   * Should we have a CDT Cloud youtube channel?
   * Is CDT Cloud the right name for this group? (Theia CDT? Code CDT?)
