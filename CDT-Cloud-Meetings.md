@@ -18,6 +18,51 @@ The next meetings are:
 
 ## Agenda
 
+### Dec 16, 2024 (Philip)
+
+* Welcome [All]
+  * New attendee introductions
+* Action items from previous meetings [All]
+* News
+  * Philip to add TheiaCon talk links: https://www.youtube.com/watch?v=WKv-MquilXk&list=PLy7t4z5SYNaQAGs0tr_ZSv3h2GKH2G50X
+* Marketing [Philip/Jonas]
+  * Should we have a CDT Cloud youtube channel?
+    * Add playlist, Theia Youtube Channel
+  * Is CDT Cloud the right name for this group? (Theia CDT? Code CDT?)
+    * Wait for decision renaming Theia IDE and then reconsider
+  * Cross project activities of interest (permanent item)
+* CDT Cloud Update [Philip]
+* Component Updates
+  * [CDT Cloud Blueprint](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint) [Stefan]
+    * CDT Cloud Blueprint 1.52 released
+  * [Trace Compass Cloud](https://github.com/eclipse-cdt-cloud/vscode-trace-extension) [Matthew/Bernd]
+    * User-defined gant charts and x/y charts with minimal code modifications
+    * Backend for custom flame graphs
+    * New repo: trace-viewer-examples (2 docker examples with Theia standalone and traces)
+    * Presentation at https://www.dorsal.polymtl.ca/en/evenements/dec2024
+  * [CDT GDB DAP Adapter](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter) and [Amalgamator](https://github.com/eclipse-cdt-cloud/cdt-amalgamator) [Jonah]
+     * GDB DAP: Refactoring for web deployment support
+  * [VS Code Memory Inspector](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector) [Jens/Rob]
+  * [VS Code Peripheral Inspector](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector) [Jens/Rob]
+  * [VS Code Serial Monitor](https://github.com/eclipse-cdt-cloud/vscode-serial-monitor) [Jens/Rob]
+  * [VS Code Clangd Multi-project](https://github.com/eclipse-cdt-cloud/vscode-clangd) [Philip]
+* New Initiatives & Ideas
+  * Hardware Breakpoints [Philip]
+    * Evaluate current support together with a proof-of-concept gdb-dap and Theia implementation? [Asim, Mark]
+  * Registers View (compare/contrast with peripheral inspector) [Jens]
+  * Multicore Debug? [Philip]
+  * Custom Disassembly View? [Rob] - https://github.com/microsoft/vscode/issues/200880
+    * Split: https://github.com/microsoft/vscode/issues/227169
+  * Proposed eclipse projects for AI workgroup. Looking for interested parties.
+    * Incubation in trace compass project while we await AI WG
+    * TCXA Trace Compass Extended Assistant.
+    * TMLL Trace server Machine Learning Library.
+    * TRAICE Tracking rt ai carbon emissions.
+* AoB
+* Confirm next meeting
+  * Jan 27th
+* New actions log
+
 ### November 25, 2024 (Philip)
 
 * Welcome [All]
