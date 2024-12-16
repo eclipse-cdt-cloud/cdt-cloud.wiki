@@ -26,20 +26,13 @@ The next meetings are:
 * News
   * Philip to add TheiaCon talk links: https://www.youtube.com/watch?v=WKv-MquilXk&list=PLy7t4z5SYNaQAGs0tr_ZSv3h2GKH2G50X
 * Marketing [Philip/Jonas]
-  * Should we have a CDT Cloud youtube channel?
-    * Add playlist, Theia Youtube Channel
-  * Is CDT Cloud the right name for this group? (Theia CDT? Code CDT?)
-    * Wait for decision renaming Theia IDE and then reconsider
+  * Should we have a CDT Cloud youtube channel? -> Playlist: https://www.youtube.com/watch?v=WKv-MquilXk&list=PL0TurGuIIQyL10zF2-EhcXQUotAmzInFq
+  * Is CDT Cloud the right name for this group? (Theia CDT? Code CDT?) -> Wait for decision renaming Theia IDE and then reconsider
   * Cross project activities of interest (permanent item)
 * CDT Cloud Update [Philip]
 * Component Updates
   * [CDT Cloud Blueprint](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint) [Stefan]
-    * CDT Cloud Blueprint 1.52 released
   * [Trace Compass Cloud](https://github.com/eclipse-cdt-cloud/vscode-trace-extension) [Matthew/Bernd]
-    * User-defined gant charts and x/y charts with minimal code modifications
-    * Backend for custom flame graphs
-    * New repo: trace-viewer-examples (2 docker examples with Theia standalone and traces)
-    * Presentation at https://www.dorsal.polymtl.ca/en/evenements/dec2024
   * [CDT GDB DAP Adapter](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter) and [Amalgamator](https://github.com/eclipse-cdt-cloud/cdt-amalgamator) [Jonah]
      * CDT GDB VSCode/Adapter have published a new major version that includes the refactoring for web based debugger flows
      * This highlighted that the extension (cdt-gdb-vscode) is quite dated in technology and has failed to publish recently. I (Jonah) am considering doing a whole-scale update, which will mean another major version bump to highlight that change.
@@ -54,11 +47,6 @@ The next meetings are:
   * Multicore Debug? [Philip]
   * Custom Disassembly View? [Rob] - https://github.com/microsoft/vscode/issues/200880
     * Split: https://github.com/microsoft/vscode/issues/227169
-  * Proposed eclipse projects for AI workgroup. Looking for interested parties.
-    * Incubation in trace compass project while we await AI WG
-    * TCXA Trace Compass Extended Assistant.
-    * TMLL Trace server Machine Learning Library.
-    * TRAICE Tracking rt ai carbon emissions.
 * AoB
 * Confirm next meeting
   * Jan 27th
