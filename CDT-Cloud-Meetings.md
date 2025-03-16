@@ -20,6 +20,38 @@ The next meetings are:
 
 ## Agenda
 
+### Mar 24, 2025 (Philip)
+
+* Welcome [All]
+  * New attendee introductions
+* Action items from previous meetings [All]
+  * Contact Rob to get a summary of multi-core debug VS Code state [Jens]
+  * Send out an email to initiate potential initiative on web debug [Philip]
+* News
+* Marketing [Philip/Jonas]
+  * Cross project activities of interest (permanent item)
+* CDT Cloud Update [Philip]
+* Component Updates
+  * [CDT Cloud Blueprint](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint) [Stefan]
+  * [Trace Compass Cloud](https://github.com/eclipse-cdt-cloud/vscode-trace-extension) [Matthew/Bernd]
+  * [CDT GDB DAP Adapter](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter) and [Amalgamator](https://github.com/eclipse-cdt-cloud/cdt-amalgamator) [Jonah]
+  * [VS Code Memory Inspector](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector) [Jens/Rob]
+  * [VS Code Peripheral Inspector](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector) [Jens/Rob]
+  * [VS Code Serial Monitor](https://github.com/eclipse-cdt-cloud/vscode-serial-monitor) [Jens/Rob]
+  * [VS Code Clangd Multi-project](https://github.com/eclipse-cdt-cloud/vscode-clangd) [Philip]
+* New Initiatives & Ideas
+  * Hardware Breakpoints [Philip]
+    * Evaluate current support together with a proof-of-concept gdb-dap and Theia implementation? [Asim, Mark]
+  * Registers View (compare/contrast with peripheral inspector) [Jens]
+  * Multicore Debug? [Philip]
+  * Web debugging with cdt-gdb-adapter [Tobias]
+  * Custom Disassembly View? [Rob] - https://github.com/microsoft/vscode/issues/200880
+    * Split: https://github.com/microsoft/vscode/issues/227169
+* AoB
+* Confirm next meeting
+  * Apr 28th
+* New actions log
+
 ### Feb 24, 2025 (Philip)
 
 * Welcome [All]
