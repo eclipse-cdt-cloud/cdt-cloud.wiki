@@ -44,10 +44,9 @@ The next meetings are:
   * [VS Code Clangd Multi-project](https://github.com/eclipse-cdt-cloud/vscode-clangd) [Philip]
 * New Initiatives & Ideas
   * Hardware Breakpoints [Philip]
-    * Evaluate current support together with a proof-of-concept gdb-dap and Theia implementation? [Asim, Mark]
   * Registers View (compare/contrast with peripheral inspector) [Jens]
-  * Multicore Debug? [Philip]
   * Web debugging with cdt-gdb-adapter [Tobias]
+  * Multicore Debug? [Philip]
   * Custom Disassembly View? [Rob] - https://github.com/microsoft/vscode/issues/200880
     * Split: https://github.com/microsoft/vscode/issues/227169
 * AoB
