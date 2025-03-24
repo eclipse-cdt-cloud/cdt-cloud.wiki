@@ -51,6 +51,7 @@ The next meetings are:
     * Split: https://github.com/microsoft/vscode/issues/227169
 * AoB
   * AI, finally got to C/C++ testing [Matthew]
+  * Commit signing, should we do it? [Matthew]
 * Confirm next meeting
   * Apr 28th
 * New actions log
