@@ -26,7 +26,6 @@ The next meetings are:
   * New attendee introductions
 * Action items from previous meetings [All]
   * Contact Rob to get a summary of multi-core debug VS Code state [Jens]
-  * Send out an email to initiate potential initiative on web debug [Philip]
 * News
 * Marketing [Philip/Jonas]
   * Cross project activities of interest (permanent item)
