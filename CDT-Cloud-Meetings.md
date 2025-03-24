@@ -20,6 +20,37 @@ The next meetings are:
 
 ## Agenda
 
+### Apr 28, 2025 (Philip)
+
+* Welcome [All]
+  * New attendee introductions
+* Action items from previous meetings [All]
+* News
+* Marketing [Philip/Jonas]
+  * Cross project activities of interest (permanent item)
+* CDT Cloud Update [Philip]
+* Component Updates
+  * [CDT Cloud Blueprint](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint) [Stefan]
+  * [Trace Compass Cloud](https://github.com/eclipse-cdt-cloud/vscode-trace-extension) [Matthew/Bernd]
+  * [CDT GDB DAP Adapter](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter) and [Amalgamator](https://github.com/eclipse-cdt-cloud/cdt-amalgamator) [Jonah]
+  * [VS Code Memory Inspector](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector) [Jens/Rob]
+  * [VS Code Peripheral Inspector](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector) [Jens/Rob]
+  * [VS Code Serial Monitor](https://github.com/eclipse-cdt-cloud/vscode-serial-monitor) [Jens/Rob]
+  * [VS Code Clangd Multi-project](https://github.com/eclipse-cdt-cloud/vscode-clangd) [Philip]
+* New Initiatives & Ideas
+  * Hardware Breakpoints [Philip]
+  * Registers View (compare/contrast with peripheral inspector) [Jens]
+  * Web debugging with cdt-gdb-adapter [Tobias]
+  * Multicore Debug? [Philip]
+  * Custom Disassembly View? [Rob] - https://github.com/microsoft/vscode/issues/200880
+    * Split: https://github.com/microsoft/vscode/issues/227169
+* AoB
+  * Commit signing, should we do it? [Matthew] https://docs.github.com/en/authentication/managing-commit-signature-verification/telling-git-about-your-signing-key https://docs.github.com/en/authentication/managing-commit-signature-verification/signing-commits (Suggestion from last meeting)
+  * SBOM export best practices?
+* Confirm next meeting
+  * May 26th -- Philip not available, move or someone else takes over?
+* New actions log
+
 ### Mar 24, 2025 (Philip)
 
 * Welcome [All]
