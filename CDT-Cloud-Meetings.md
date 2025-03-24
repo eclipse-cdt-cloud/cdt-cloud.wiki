@@ -51,7 +51,7 @@ The next meetings are:
     * Split: https://github.com/microsoft/vscode/issues/227169
 * AoB
   * AI, finally got to C/C++ testing [Matthew]
-  * Commit signing, should we do it? [Matthew]
+  * Commit signing, should we do it? [Matthew] https://docs.github.com/en/authentication/managing-commit-signature-verification/telling-git-about-your-signing-key https://docs.github.com/en/authentication/managing-commit-signature-verification/signing-commits
 * Confirm next meeting
   * Apr 28th
 * New actions log
