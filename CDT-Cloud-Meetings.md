@@ -37,6 +37,7 @@ The next meetings are:
     * Moving packages to vscode extension
     * Multi-root repo
     * Would like other opinions on way forward.
+    * TMLL is progressing well, next steps would be roofline model. May be interesting for ST/ARM/other hardware friends.
   * [CDT GDB DAP Adapter](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter) and [Amalgamator](https://github.com/eclipse-cdt-cloud/cdt-amalgamator) [Jonah]
   * [VS Code Memory Inspector](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector) [Jens/Rob]
   * [VS Code Peripheral Inspector](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector) [Jens/Rob]
