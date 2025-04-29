@@ -44,6 +44,7 @@ The next meetings are:
   * Custom Disassembly View? [Rob] - https://github.com/microsoft/vscode/issues/200880
     * Split: https://github.com/microsoft/vscode/issues/227169
 * AoB
+  * Extensions to support C/C++ (Microsoft enforcing its license for their proprietary extensions)
   * Commit signing, should we do it? [Matthew] https://docs.github.com/en/authentication/managing-commit-signature-verification/telling-git-about-your-signing-key https://docs.github.com/en/authentication/managing-commit-signature-verification/signing-commits (Suggestion from last meeting)
   * SBOM export best practices?
 * Confirm next meeting
