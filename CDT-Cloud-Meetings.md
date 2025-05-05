@@ -84,7 +84,7 @@ The next meetings are:
   * AI, finally got to C/C++ testing [Matthew]
   * Commit signing, should we do it? [Matthew] https://docs.github.com/en/authentication/managing-commit-signature-verification/telling-git-about-your-signing-key https://docs.github.com/en/authentication/managing-commit-signature-verification/signing-commits
 * Confirm next meeting
-  * Apr 28th
+  * Jun 16th
 * New actions log
 
 ### Feb 24, 2025 (Philip)
