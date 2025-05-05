@@ -48,7 +48,7 @@ The next meetings are:
   * Commit signing, should we do it? [Matthew] https://docs.github.com/en/authentication/managing-commit-signature-verification/telling-git-about-your-signing-key https://docs.github.com/en/authentication/managing-commit-signature-verification/signing-commits (Suggestion from last meeting)
   * SBOM export best practices?
 * Confirm next meeting
-  * May 26th -- Philip not available, move or someone else takes over?
+  * June 16th
 * New actions log
 
 ### Mar 24, 2025 (Philip)
