@@ -19,6 +19,36 @@ The next meetings are:
 
 ## Agenda
 
+### Jun 16, 2025 (Philip)
+
+* Welcome [All]
+  * New attendee introductions
+* Action items from previous meetings [All]
+* News
+* Marketing [Philip/Jonas]
+  * Cross project activities of interest (permanent item)
+* CDT Cloud Update [Philip]
+* Component Updates
+  * [CDT Cloud Blueprint](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint) [Stefan]
+  * [Trace Compass Cloud](https://github.com/eclipse-cdt-cloud/vscode-trace-extension) [Matthew/Bernd]
+  * [CDT GDB DAP Adapter](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter) and [Amalgamator](https://github.com/eclipse-cdt-cloud/cdt-amalgamator) [Jonah]
+  * [VS Code Memory Inspector](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector) [Jens/Rob]
+  * [VS Code Peripheral Inspector](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector) [Jens/Rob]
+  * [VS Code Serial Monitor](https://github.com/eclipse-cdt-cloud/vscode-serial-monitor) [Jens/Rob]
+  * [VS Code Clangd Multi-project](https://github.com/eclipse-cdt-cloud/vscode-clangd) [Philip]
+* New Initiatives & Ideas
+  * Hardware Breakpoints [Philip]
+  * Registers View (compare/contrast with peripheral inspector) [Jens]
+  * Web debugging with cdt-gdb-adapter [Tobias]
+  * Multicore Debug? [Philip]
+  * Custom Disassembly View? [Rob] - https://github.com/microsoft/vscode/issues/200880
+    * Split: https://github.com/microsoft/vscode/issues/227169
+* AoB
+  * Extensions to support C/C++ (Microsoft enforcing its license for their proprietary extensions)
+* Confirm next meeting
+  * July 21th
+* New actions log
+
 ### May 5, 2025 (Philip)
 
 * Welcome [All]
