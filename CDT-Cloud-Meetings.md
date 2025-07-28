@@ -48,7 +48,7 @@ The next meetings are:
 * AoB
   * Extensions to support C/C++ (Microsoft enforcing its license for their proprietary extensions)
 * Confirm next meeting
-  * July 28th
+  * August 25th
 * New actions log
 
 ### Jun 16, 2025 (Philip)
