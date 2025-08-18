@@ -14,7 +14,7 @@ The next meetings are:
   * Monday, June 16, 2025 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
   * Monday, July 28, 2025 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
   * Monday, August 25, 2025 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
-  * Monday, September 22, 2025 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
+  * Monday, September 29, 2025 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
   * Monday, October 27, 2025 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
   * Monday, November 24, 2025 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
   * Monday, December 22, 2025 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
