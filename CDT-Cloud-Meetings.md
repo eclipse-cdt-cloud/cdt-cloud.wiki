@@ -48,7 +48,7 @@ The next meetings are:
 * AoB
   * Thank you Jonah (from Matthew)
 * Confirm next meeting
-  * September 22
+  * September 29
 * New actions log
 
 ### July 28, 2025 (Philip)
