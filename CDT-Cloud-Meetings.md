@@ -41,7 +41,7 @@ The next meetings are:
   * Monthly Call on Trace-related Topics [Bernd]
   * Hardware Breakpoints [Philip/Mark]
   * Web debugging with cdt-gdb-adapter [Tobias]
-  * Multicore Debug? [Philip]
+  * Multicore Debug? [Session-specific Breakpoint support](https://github.com/microsoft/vscode/issues/181794) in VS Code [Jens]
   * Custom Disassembly View? [Rob/Jens] - https://github.com/microsoft/vscode/issues/200880
     * Split: https://github.com/microsoft/vscode/issues/227169
 * AoB
