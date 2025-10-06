@@ -45,6 +45,7 @@ The next meetings are:
   * Custom Disassembly View? [Rob/Jens] - https://github.com/microsoft/vscode/issues/200880
     * Split: https://github.com/microsoft/vscode/issues/227169
 * AoB
+  * [Arm Device Manager VS Code Extension](https://marketplace.visualstudio.com/items?itemName=Arm.device-manager) to CDT Cloud?
 * Confirm next meeting
   * November 24, 2025
 * New actions log
