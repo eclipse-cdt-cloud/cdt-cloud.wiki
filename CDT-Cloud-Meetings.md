@@ -46,7 +46,7 @@ The next meetings are:
     * Split: https://github.com/microsoft/vscode/issues/227169
 * AoB
 * Confirm next meeting
-  * October 27, 2025
+  * November 24, 2025
 * New actions log
 
 ### August 25, 2025 (Jens)
