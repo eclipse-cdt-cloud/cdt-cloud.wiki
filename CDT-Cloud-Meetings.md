@@ -38,6 +38,7 @@ The next meetings are:
   * [VS Code Serial Monitor](https://github.com/eclipse-cdt-cloud/vscode-serial-monitor) [Jens/Rob]
   * [VS Code Clangd Multi-project](https://github.com/eclipse-cdt-cloud/vscode-clangd) [Philip]
 * New Initiatives & Ideas
+  * Monthly Call on Trace-related Topics
   * Hardware Breakpoints [Philip/Mark]
   * Registers View (compare/contrast with peripheral inspector) [Jens]
   * Web debugging with cdt-gdb-adapter [Tobias]
