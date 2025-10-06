@@ -20,7 +20,7 @@ The next meetings are:
 
 ## Agenda
 
-### September 29, 2025 (Philip)
+### Oct 6, 2025 (Philip)
 
 * Welcome [All]
   * New attendee introductions
