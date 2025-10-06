@@ -40,7 +40,6 @@ The next meetings are:
 * New Initiatives & Ideas
   * Monthly Call on Trace-related Topics [Bernd]
   * Hardware Breakpoints [Philip/Mark]
-  * Registers View (compare/contrast with peripheral inspector) [Jens]
   * Web debugging with cdt-gdb-adapter [Tobias]
   * Multicore Debug? [Philip]
   * Custom Disassembly View? [Rob/Jens] - https://github.com/microsoft/vscode/issues/200880
