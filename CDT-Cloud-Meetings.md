@@ -20,6 +20,36 @@ The next meetings are:
 
 ## Agenda
 
+### Nov 24, 2025 (Jonah)
+
+* Welcome [All]
+  * New attendee introductions
+* Action items from previous meetings [All]
+* News
+* Marketing [Philip/Jonas]
+  * Cross project activities of interest (permanent item)
+* CDT Cloud Update [Philip]
+* Component Updates
+  * [CDT Cloud Blueprint](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint) [Stefan]
+  * [Trace Compass Cloud](https://github.com/eclipse-cdt-cloud/vscode-trace-extension) [Matthew/Bernd]
+  * [CDT GDB DAP Adapter](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter) and [Amalgamator](https://github.com/eclipse-cdt-cloud/cdt-amalgamator) [Jonah]
+  * [VS Code Memory Inspector](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector) [Jens/Rob]
+  * [VS Code Peripheral Inspector](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector) [Jens/Rob]
+  * [VS Code Serial Monitor](https://github.com/eclipse-cdt-cloud/vscode-serial-monitor) [Jens/Rob]
+  * [VS Code Clangd Multi-project](https://github.com/eclipse-cdt-cloud/vscode-clangd) [Philip]
+* New Initiatives & Ideas
+  * Monthly Call on Trace-related Topics [Bernd]
+  * Hardware Breakpoints [Philip/Mark]
+  * Web debugging with cdt-gdb-adapter [Tobias]
+  * Multicore Debug? [Session-specific Breakpoint support](https://github.com/microsoft/vscode/issues/181794) in VS Code [Jens]
+  * Custom Disassembly View? [Rob/Jens] - https://github.com/microsoft/vscode/issues/200880
+    * Split: https://github.com/microsoft/vscode/issues/227169
+* AoB
+  * [Arm Device Manager VS Code Extension](https://marketplace.visualstudio.com/items?itemName=Arm.device-manager) to CDT Cloud?
+* Confirm next meeting
+  * Dec 22, 2025
+* New actions log
+
 ### Oct 6, 2025 (Philip)
 
 * Welcome [All]
