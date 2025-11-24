@@ -16,15 +16,14 @@ The next meetings are:
   * Monday, August 25, 2025 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
   * Monday, Oct 6, 2025 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
   * Monday, November 24, 2025 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
-  * Monday, December 22, 2025 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
+  * (Provisionally cancelled) Monday, December 22, 2025 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
 
 ## Agenda
 
-### Nov 24, 2025 (Jonah)
+### Date TBD, Dec 2025 or Jan 2026
 
 * Welcome [All]
   * New attendee introductions
-  * New committer introductions - [Christian](https://projects.eclipse.org/projects/ecd.cdt-cloud/elections/election-christian-walther-eclipse-cdt-cloud)
 * Action items from previous meetings [All]
 * News
 * Marketing [Philip/Jonas]
@@ -48,8 +47,67 @@ The next meetings are:
 * AoB
   * [Arm Device Manager VS Code Extension](https://marketplace.visualstudio.com/items?itemName=Arm.device-manager) to CDT Cloud?
 * Confirm next meeting
-  * Dec 22, 2025
+  * ???
 * New actions log
+
+### Nov 24, 2025 (Jonah)
+
+_Minutes included in italics_
+
+* Welcome [All]
+  * New attendee introductions
+  * New committer introductions - [Christian](https://projects.eclipse.org/projects/ecd.cdt-cloud/elections/election-christian-walther-eclipse-cdt-cloud)
+* Action items from previous meetings [All]
+* News
+  * _Significant new investment in Open VSX coming, evidenced by [Amazon's investment](https://blogs.eclipse.org/post/mike-milinkovich/aws-invests-strengthening-open-source-infrastructure-eclipse-foundation) and open job reqs (such as [this one](https://eclipsefoundation.applytojob.com/apply/jCJb8w7r8c/Infrastructure-Engineer?source=Our%20Career%20Page%20Widget) and others)_
+* Marketing [Philip/Jonas]
+  * Cross project activities of interest (permanent item)
+  * _Reach out to Amazon and other interested parties and make sure they know this group exists_
+* CDT Cloud Update [Philip]
+* Component Updates
+  * [CDT Cloud Blueprint](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint) [Stefan]
+  * [Trace Compass Cloud](https://github.com/eclipse-cdt-cloud/vscode-trace-extension) [Matthew/Bernd]
+    * _Ericsson is taking a step back from TraceCompass open source contributions (a business decision)_
+    * _TraceCompass current Committers/Project Leads are looking for people to help transition the project to to keep in running well_
+    * _Many new features and improvements in recent weeks_
+      * _Markers on callstacks_
+      * _Pinning rows in the Theia extension_
+      * _Density view to show latency, this is in Java TraceCompass front-end, API in place for Theia/VSCode front-end, but not visible in UI yet_
+      * _New raw data provider_
+      * _CTF parser has significant (10,000x) performance improvements in some corner cases_
+      * _CTF2 integration currently broken as exact specification and what is written by LTTNG differ slightly. This is a new specification version for CTF_
+  * [CDT GDB DAP Adapter](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter) and [Amalgamator](https://github.com/eclipse-cdt-cloud/cdt-amalgamator) [Jonah]
+    * _New release of adapter in recent days that addresses usability issue and improves assembly debugging_
+    * _Better handling of connect to running targets for cases where targets should not be stopped_
+    * _Better handling / control of which threads stop to ensure that the "wrong" thread is not unnecessarily paused. This is extra important in machine control cases where stopping the wrong thread on a running system is extra problematic. In addition to improvements in the adapter, improvements in GDB are needed and being done_
+    * _Amalgamator is not seeing much interest, without some new PRs/Issues soon the repo will be archived (it can be "un-archived" if needed)_
+    * _If/when amalagamtor goes away, the memory view in the adapter extension can be removed in favour of the memory inspector_
+  * [VS Code Memory Inspector](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector) [Jens/Rob]
+  * [VS Code Peripheral Inspector](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector) [Jens/Rob]
+  * [VS Code Serial Monitor](https://github.com/eclipse-cdt-cloud/vscode-serial-monitor) [Jens/Rob]
+  * [VS Code Clangd Multi-project](https://github.com/eclipse-cdt-cloud/vscode-clangd) [Philip]
+* New Initiatives & Ideas
+  * Monthly Call on Trace-related Topics [Bernd]
+    * _In light of the news above, this becomes even more important, see actions below_
+  * Hardware Breakpoints [Philip/Mark]
+  * Web debugging with cdt-gdb-adapter [Tobias]
+    * _If someone in the community is actively interested, please reach out to Tobias to see if we can progress this area_
+  * Multicore Debug? [Session-specific Breakpoint support](https://github.com/microsoft/vscode/issues/181794) in VS Code [Jens]
+    * _This has stalled on VSCode side, to progress this forward probably needs Theia or one of the other non-VSCode IDEs to implement and then return to Microsoft to get protocols and UI updated as needed, using the implemented versions as examples_
+  * Custom Disassembly View? [Rob/Jens] - https://github.com/microsoft/vscode/issues/200880
+    * Split: https://github.com/microsoft/vscode/issues/227169
+* AoB
+  * [Arm Device Manager VS Code Extension](https://marketplace.visualstudio.com/items?itemName=Arm.device-manager) to CDT Cloud?
+    * _Stavros may be interested in this area, keep it on the agenda for another meeting_
+* Confirm next meeting
+  * Dec 22, 2025
+    * _Provisionally cancelled as most won't be around Christmas week, can Philip try to reschedule to earlier in Dec or in the new year_
+* New actions log
+  * Jens: Create issue in amalgamator if desired to keep amalgamator live.
+  * Mark/Paul: Create a monthly call on trace related topics with the support of Jonah/Matthew
+  * Philip: Ensure that Paul (from Renesas) is included in Meeting invite for the CDT Cloud monthly meeting
+  * Philip: Schedule next meeting
+
 
 ### Oct 6, 2025 (Philip)
 
