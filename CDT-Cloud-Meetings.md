@@ -24,6 +24,7 @@ The next meetings are:
 
 * Welcome [All]
   * New attendee introductions
+  * New committer introductions - [Christian](https://projects.eclipse.org/projects/ecd.cdt-cloud/elections/election-christian-walther-eclipse-cdt-cloud)
 * Action items from previous meetings [All]
 * News
 * Marketing [Philip/Jonas]
