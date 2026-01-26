@@ -11,7 +11,6 @@ You can also import the [open CDT Cloud meeting calendar](https://calendar.googl
 
 The next meetings are:
 
-  * Monday, Jan 26, 2026 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
   * Monday, Feb 23, 2026 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
   * Monday, Mar 23, 2026 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
   * Monday, Apr 27, 2026 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
@@ -19,6 +18,35 @@ The next meetings are:
   * Monday, Jun 22, 2026 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
 
 ## Agenda
+
+### Feb 23, 2026
+
+* Welcome [All]
+  * New attendee introductions
+* Action items from previous meetings [All]
+* News
+* Marketing [Philip/Jonas]
+  * Cross project activities of interest (permanent item)
+* CDT Cloud Update [Philip]
+* Component Updates
+  * [CDT Cloud Blueprint](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint) [Stefan]
+  * [Trace Compass Cloud](https://github.com/eclipse-cdt-cloud/vscode-trace-extension) [Matthew]
+  * [CDT GDB DAP Adapter](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter) and [Amalgamator](https://github.com/eclipse-cdt-cloud/cdt-amalgamator) [Jonah/Jens]
+  * [VS Code Memory Inspector](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector) [Jens]
+  * [VS Code Peripheral Inspector](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector) [Jens]
+  * [VS Code Serial Monitor](https://github.com/eclipse-cdt-cloud/vscode-serial-monitor) [Jens]
+  * [VS Code Clangd Multi-project](https://github.com/eclipse-cdt-cloud/vscode-clangd) [Philip]
+* New Initiatives & Ideas
+  * Monthly Call on Trace-related Topics [Bernd]
+  * Hardware Breakpoints [Paul]
+  * Web debugging with cdt-gdb-adapter [Tobias]
+  * Multicore Debug? [Session-specific Breakpoint support](https://github.com/microsoft/vscode/issues/181794) in VS Code [Jens]
+  * Custom Disassembly View? [Rob/Jens] - https://github.com/microsoft/vscode/issues/227169
+* AoB
+  * ???
+* Confirm next meeting
+  * ???
+* New actions log
 
 ### Jan 26, 2026
 
