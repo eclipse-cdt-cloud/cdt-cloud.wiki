@@ -19,7 +19,7 @@ The next meetings are:
 
 ## Agenda
 
-### Feb 23, 2026
+### Mar 23, 2026
 
 * Welcome [All]
   * New attendee introductions
@@ -37,7 +37,7 @@ The next meetings are:
   * [VS Code Serial Monitor](https://github.com/eclipse-cdt-cloud/vscode-serial-monitor) [Jens]
   * [VS Code Clangd Multi-project](https://github.com/eclipse-cdt-cloud/vscode-clangd) [Philip]
 * New Initiatives & Ideas
-  * Monthly Call on Trace-related Topics [Bernd]
+  * Monthly Call on Trace-related Topics [Matthew]
   * Hardware Breakpoints [Paul]
   * Web debugging with cdt-gdb-adapter [Tobias]
   * Multicore Debug? [Session-specific Breakpoint support](https://github.com/microsoft/vscode/issues/181794) in VS Code [Jens]
@@ -47,6 +47,50 @@ The next meetings are:
 * Confirm next meeting
   * ???
 * New actions log
+
+### Feb 23, 2026
+
+* Welcome [All]
+  * New attendee introductions
+* Action items from previous meetings [All]
+* News
+* Marketing [Philip/Jonas]
+  * Cross project activities of interest (permanent item)
+  * ARM and EclipseSource are working on joint blogpost on usage of CDT Cloud
+* CDT Cloud Update [Philip]
+* Component Updates
+  * [CDT Cloud Blueprint](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint) [Stefan]
+    * Follows Theia community release
+    * CDT Cloud blueprint comes one month after quarterly Theia
+    * Soon switching from Theia trace compass extension to VSCode trace compass extension
+  * [Trace Compass Cloud](https://github.com/eclipse-cdt-cloud/vscode-trace-extension) [Matthew]
+    * Matthew needs help to make a Trace Compass release, includes support of CTF2
+    * Other features include various significant speed improvements
+    * TMLL investigating MCP server - recommendation to use/investigate using skills instead
+    * 11th March is next trace compass call
+  * [CDT GDB DAP Adapter](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter) and [Amalgamator](https://github.com/eclipse-cdt-cloud/cdt-amalgamator) [Jonah/Jens]
+    * Renesas still using it
+    * Florent @ ST has investigating use of amalgamator and wil reach out to Jonah if helpful
+  * [VS Code Memory Inspector](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector) [Jens]
+  * [VS Code Peripheral Inspector](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector) [Jens]
+  * [VS Code Serial Monitor](https://github.com/eclipse-cdt-cloud/vscode-serial-monitor) [Jens]
+  * [VS Code Clangd Multi-project](https://github.com/eclipse-cdt-cloud/vscode-clangd) [Philip]
+    * Nathan + Philip discussed use of the clangd fork and what its future is
+    * In reference to PR https://github.com/clangd/vscode-clangd/pull/810
+    * vscode clangd extension needs additional contributions
+* New Initiatives & Ideas
+  * Monthly Call on Trace-related Topics [Matthew]
+    * 11th March is next trace compass call
+  * Hardware Breakpoints [Paul]
+  * Web debugging with cdt-gdb-adapter [Tobias]
+  * Multicore Debug? [Session-specific Breakpoint support](https://github.com/microsoft/vscode/issues/181794) in VS Code [Jens]
+  * Custom Disassembly View? [Rob/Jens] - https://github.com/microsoft/vscode/issues/227169
+* AoB
+* Confirm next meeting
+  * 23 March at 16:00 Europe time
+* New actions log
+  * Release cdt-gdb-adapter once Christian asks in a PR with a small bug fix
+  * Philip to track down differing links for meeting in google meet (Now done - correct meeting is https://meet.google.com/fyw-gpev-ujs)
 
 ### Jan 26, 2026
 
