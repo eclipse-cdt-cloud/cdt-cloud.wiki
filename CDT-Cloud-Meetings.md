@@ -69,8 +69,8 @@ The next meetings are:
     * TMLL investigating MCP server - recommendation to use/investigate using skills instead
     * 11th March is next trace compass call
   * [CDT GDB DAP Adapter](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter) and [Amalgamator](https://github.com/eclipse-cdt-cloud/cdt-amalgamator) [Jonah/Jens]
-    * Renesas still using it
-    * Florent @ ST has investigating use of amalgamator and wil reach out to Jonah if helpful
+    * No special updates on the adapter
+    * As for the amalgamator Renesas still using it and Florent @ ST has investigating use of it and will reach out to Jonah if he can be of help
   * [VS Code Memory Inspector](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector) [Jens]
   * [VS Code Peripheral Inspector](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector) [Jens]
   * [VS Code Serial Monitor](https://github.com/eclipse-cdt-cloud/vscode-serial-monitor) [Jens]
