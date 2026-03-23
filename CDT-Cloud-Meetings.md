@@ -25,6 +25,7 @@ The next meetings are:
   * New attendee introductions
 * Action items from previous meetings [All]
 * News
+  * CMSIS Meeting at Embedded World: mentioned collaboration and usage of Eclipse CDT Cloud parts (GDB adapter, Memory Inspector, Peripheral Inspector). [Jens]
 * Marketing [Philip/Jonas]
   * Cross project activities of interest (permanent item)
 * CDT Cloud Update [Philip]
@@ -33,11 +34,24 @@ The next meetings are:
   * [Trace Compass Cloud](https://github.com/eclipse-cdt-cloud/vscode-trace-extension) [Matthew]
   * [CDT GDB DAP Adapter](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter) and [Amalgamator](https://github.com/eclipse-cdt-cloud/cdt-amalgamator) [Jonah/Jens]
     * Extending the adapter: discussion [#209](https://github.com/eclipse-cdt-cloud/cdt-gdb-vscode/issues/209) [Christian]
+    * [Update from Jens]
+      * Activity from Asim to complete HW/SW breakpoint types
+      * Released v2.7.0 to push out a series of fixes. Thanks to all contributors!
+        * Preconnect commands before attaching to inferior/target.
+        * Settings to control `updateThreadInfo` behavior.
+        * Switch to trusted publishing after token policy changes on NPM.
+      * Commands to allow (global) configuration of display radix. Work ongoing.
+      * More contributions in the pipe, some stalled due to lack of responses.
   * [VS Code Memory Inspector](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector) [Jens]
   * [VS Code Peripheral Inspector](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector) [Jens]
+    * View performance improvements (lazy loading). Thanks for the contribution!
+    * Extension API extended to expose interrupt name tables.
+    * Dependency updates (been a while since last release).
+    * Preparing next release. Considering publish of separate NPM package for extension API.
   * [VS Code Serial Monitor](https://github.com/eclipse-cdt-cloud/vscode-serial-monitor) [Jens]
   * [VS Code Clangd Multi-project](https://github.com/eclipse-cdt-cloud/vscode-clangd) [Philip]
 * New Initiatives & Ideas
+  * More alignment between interested parties/contributors (project board, sharing plans, etc). Would it lower barrier for new contributors? [Jens]
   * Monthly Call on Trace-related Topics [Matthew]
   * Hardware Breakpoints [Paul]
   * Web debugging with cdt-gdb-adapter [Tobias]
