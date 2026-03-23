@@ -19,19 +19,25 @@ The next meetings are:
 
 ## Agenda
 
-### Mar 23, 2026 (Philip)
+
+### Mar 23, 2026 (Jonah)
 
 * Welcome [All]
   * New attendee introductions
 * Action items from previous meetings [All]
 * News
   * CMSIS Meeting at Embedded World: mentioned collaboration and usage of Eclipse CDT Cloud parts (GDB adapter, Memory Inspector, Peripheral Inspector). [Jens]
+  * Made an MCP for Trace Compass - token cost reduced from billions to thousands by using deterministic MCP to handle the data part allowing LLM to handle language part  [Matthew]
+    * PR needs a review https://github.com/eclipse-tmll/tmll/pull/15
+  * Matthew can make connection between Tracecompass contributor that speaks Vietnamese with Renesas' Vietnamese team
 * Marketing [Philip/Jonas]
   * Cross project activities of interest (permanent item)
 * CDT Cloud Update [Philip]
 * Component Updates
   * [CDT Cloud Blueprint](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint) [Stefan]
+    * Theia Blueprint --> Theia IDE... Should CDT Cloud Blueprint do the same? [ACTION to discuss in the future?]
   * [Trace Compass Cloud](https://github.com/eclipse-cdt-cloud/vscode-trace-extension) [Matthew]
+    * See News above about MCP
   * [CDT GDB DAP Adapter](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter) and [Amalgamator](https://github.com/eclipse-cdt-cloud/cdt-amalgamator) [Jonah/Jens]
     * Extending the adapter: discussion [#209](https://github.com/eclipse-cdt-cloud/cdt-gdb-vscode/issues/209) [Christian]
     * [Update from Jens]
@@ -42,6 +48,7 @@ The next meetings are:
         * Switch to trusted publishing after token policy changes on NPM.
       * Commands to allow (global) configuration of display radix. Work ongoing.
       * More contributions in the pipe, some stalled due to lack of responses.
+    * For the amalgamator Florent and Jonah are planning to talk by email about it.
   * [VS Code Memory Inspector](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector) [Jens]
   * [VS Code Peripheral Inspector](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector) [Jens]
     * View performance improvements (lazy loading). Thanks for the contribution!
@@ -52,17 +59,32 @@ The next meetings are:
   * [VS Code Clangd Multi-project](https://github.com/eclipse-cdt-cloud/vscode-clangd) [Philip]
 * New Initiatives & Ideas
   * More alignment between interested parties/contributors (project board, sharing plans, etc). Would it lower barrier for new contributors? [Jens]
+    * Where to publish common work that is happening?
+    * Thomas Froment may be helpful in helping create this.
+    * Theia has some good resources in this area
+    * Markdown for https://github.com/eclipse-cdt-cloud/ ?
+    * Action Jens to push forward with this area in general
   * Monthly Call on Trace-related Topics [Matthew]
+    * Next call is 8 April
   * Hardware Breakpoints [Paul]
-  * Web debugging with cdt-gdb-adapter [Tobias]
+    * Asim created a PR https://github.com/eclipse-cdt-cloud/cdt-gdb-vscode/pull/211
+    * Coordination between AMD on hardware breakpoints. 
+  * Web debugging with cdt-gdb-adapter [Paul]
   * Multicore Debug? [Session-specific Breakpoint support](https://github.com/microsoft/vscode/issues/181794) in VS Code [Jens]
   * Custom Disassembly View? [Rob/Jens] - https://github.com/microsoft/vscode/issues/227169
 * AoB
-  * ???
+  * Action Jonah to add Code Rabbit to cdt-gdb-adapter
+  * Paul/Rnesass looking at synchronization in multi-core debug launches with some draft/prototype code around
+  * OCX
 * Confirm next meeting
-  * ???
+  * 27 April
 * New actions log
-
+  * blueprint vs IDE naming (see above) - to be discussed further at next meeting
+  * Jonah to discuss with Florent use cases of Amalgamator and alternatives
+  * Jens to decide on next steps for improved collaboration and visibility of collaboration (see above)
+  * Jonah to turn on code rabbit for cdt-gdb-adapter
+  * Paul to take ownership of "Web debugging with cdt-gdb-adapter" initiative
+  
 ### Feb 23, 2026 (Jonah)
 
 * Welcome [All]
