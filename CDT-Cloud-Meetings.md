@@ -19,7 +19,7 @@ The next meetings are:
 
 ## Agenda
 
-### Mar 23, 2026
+### Mar 23, 2026 (Philip)
 
 * Welcome [All]
   * New attendee introductions
@@ -48,7 +48,7 @@ The next meetings are:
   * ???
 * New actions log
 
-### Feb 23, 2026
+### Feb 23, 2026 (Jonah)
 
 * Welcome [All]
   * New attendee introductions
