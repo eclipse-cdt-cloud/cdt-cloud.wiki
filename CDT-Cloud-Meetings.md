@@ -25,6 +25,7 @@ The next meetings are:
   * New attendee introductions
 * Action items from previous meetings [All]
   * blueprint vs IDE naming vs Merging CDT Cloud Blueprint into Theia IDE
+  * Ideas for a new name of CDT Cloud (given that Eclipse Cloud DevTools is renaming too)
   * Jens to decide on next steps for improved collaboration and visibility of collaboration
   * Jonah to turn on code rabbit for cdt-gdb-adapter
 * News
