@@ -45,7 +45,12 @@ The next meetings are:
       * Final touches to hex vs dec formatting by Omar (one pending PR on extension repo). Thanks to Christian for in-depth reviews!
       * [Feat: Setting Hardware/Software Breakpoint Types via Editor](https://github.com/eclipse-cdt-cloud/cdt-gdb-vscode/pull/211): Mostly ready. Someone needs to capture introduced known issues. Ideally who introduces them. 🙂 
       * [Using detach command for disconnection](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter/pull/522): discussion showed again that we need to better document connect/disconnect strategy. And make sure we don't work based on differing interpretations.
-      * Open issues that need more time/couple of meetings: TODO - Jens: Add labels for those and create project board filter/tab. 🙂
+      * Open issues that need more time/couple of meetings: TODO - Jens: Map this to a project board. 🙂
+        * [Discussion: Extending cdt-gdb-vscode and cdt-gdb-adapter for adopters](https://github.com/eclipse-cdt-cloud/cdt-gdb-vscode/issues/209)
+        * [Review behavior of closing connections](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter/issues/525)
+        * [Move from yarn to npm?](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter/issues/501)
+        * [Discussion: "pauseIfNeeded" and similar behavior for non-stop mode](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter/issues/441)
+        * [Incorrect sequence of launch/attach and configurationDone responses](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter/issues/410)
   * [VS Code Memory Inspector](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector) [Jens]
     * [Jens]
       * Contribution in review: [Add Show in Memory Inspector entry to Watch view context menu](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector/pull/166)
