@@ -39,9 +39,25 @@ The next meetings are:
   * [Trace Compass Cloud](https://github.com/eclipse-cdt-cloud/vscode-trace-extension) [Matthew]
     * See News above about MCP
   * [CDT GDB DAP Adapter](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter) and [Amalgamator](https://github.com/eclipse-cdt-cloud/cdt-amalgamator) [Jonah/Jens]
+    * [Jens]
+      * 1.7.1 release (cdt-gdb-adapter), thanks to Asim for driving it this time! No extension release since then.
+      * Various fixes (breakpoint paths, exceptions, terminate request support) from various contributors (Jonah, duyhihi91, datphan9798, Omar, Thorsten).
+      * Final touches to hex vs dec formatting by Omar (one pending PR on extension repo). Thanks to Christian for in-depth reviews!
+      * [Feat: Setting Hardware/Software Breakpoint Types via Editor](https://github.com/eclipse-cdt-cloud/cdt-gdb-vscode/pull/211): Mostly ready. Someone needs to capture introduced known issues. Ideally who introduces them. 🙂 
+      * [Using detach command for disconnection](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter/pull/522): discussion showed again that we need to better document connect/disconnect strategy. And make sure we don't work based on differing interpretations.
+      * Open issues that need more time/couple of meetings: TODO - Jens: Add labels for those and create project board filter/tab. 🙂
   * [VS Code Memory Inspector](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector) [Jens]
+    * [Jens]
+      * Contribution in review: [Add Show in Memory Inspector entry to Watch view context menu](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector/pull/166)
+      * Needs [dependency updates](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector/issues/162) before next release.
+      * Some issues piled up for triage... 😞 
   * [VS Code Peripheral Inspector](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector) [Jens]
+    * [Jens]
+      * 1.9.0 release with performance improvements.
+      * Couple of defect fixes (side effects of caching by yenanhbc, SVD processing defects by Thorsten from Arm)
+      * Some preparations for creating [NPM package for extension API](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector/issues/95) (thanks Asim!). Next on Jens' ToDo list.
   * [VS Code Serial Monitor](https://github.com/eclipse-cdt-cloud/vscode-serial-monitor) [Jens]
+    * [Jens] No updates.
   * [VS Code Clangd Multi-project](https://github.com/eclipse-cdt-cloud/vscode-clangd) [Philip]
 * New Initiatives & Ideas
   * More alignment between interested parties/contributors (project board, sharing plans, etc). Would it lower barrier for new contributors? [Jens]
