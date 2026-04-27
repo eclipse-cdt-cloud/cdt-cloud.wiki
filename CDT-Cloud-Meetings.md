@@ -19,16 +19,48 @@ The next meetings are:
 
 ## Agenda
 
+### May 18, 2026 (Philip)
+
+* Welcome [All]
+  * New attendee introductions
+* Action items from previous meetings [All]
+  * blueprint vs IDE naming vs Merging CDT Cloud Blueprint into Theia IDE
+  * Jens to decide on next steps for improved collaboration and visibility of collaboration
+  * Jonah to turn on code rabbit for cdt-gdb-adapter
+* News
+* Marketing [Philip/Jonas]
+* CDT Cloud Update [Philip]
+* Component Updates
+  * [CDT Cloud Blueprint](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint) [Stefan]
+  * [Trace Compass Cloud](https://github.com/eclipse-cdt-cloud/vscode-trace-extension) [Matthew]
+  * [CDT GDB DAP Adapter](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter) and [Amalgamator](https://github.com/eclipse-cdt-cloud/cdt-amalgamator) [Jonah/Jens]
+  * [VS Code Memory Inspector](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector) [Jens]
+  * [VS Code Peripheral Inspector](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector) [Jens]
+  * [VS Code Serial Monitor](https://github.com/eclipse-cdt-cloud/vscode-serial-monitor) [Jens]
+  * [VS Code Clangd Multi-project](https://github.com/eclipse-cdt-cloud/vscode-clangd) [Philip]
+* New Initiatives & Ideas
+  * Hardware Breakpoints [Paul]
+  * Web debugging with cdt-gdb-adapter [Paul]
+  * Multicore Debug? [Session-specific Breakpoint support](https://github.com/microsoft/vscode/issues/181794) in VS Code [Jens]
+* AoB
+* Confirm next meeting
+  * 22 June
+* New actions log
+
 ### Apr 27, 2026 (Philip)
 
 * Welcome [All]
   * New attendee introductions
 * Action items from previous meetings [All]
   * blueprint vs IDE naming (see above) - to be discussed further at next meeting
-  * Jonah to discuss with Florent use cases of Amalgamator and alternatives
-  * Jens to decide on next steps for improved collaboration and visibility of collaboration (see above)
-  * Jonah to turn on code rabbit for cdt-gdb-adapter
+    * Philip suggested to merge CDT Cloud Blueprint into Theia IDE (one more polished and popular experience that ALSO includes CDT related extensions)
+    * Philip to send out email with this suggestion to the mailing list to trigger discussion
+    * Final decision next meeting
+  * Jonah to discuss with Florent use cases of Amalgamator and alternatives -> Done, Amalgamator will be archived
+  * Jens to decide on next steps for improved collaboration and visibility of collaboration -> carry forward
+  * Jonah to turn on code rabbit for cdt-gdb-adapter -> carry forward
   * Paul to take ownership of "Web debugging with cdt-gdb-adapter" initiative
+    * Done
 * News
 * Marketing [Philip/Jonas]
   * Cross project activities of interest (permanent item)
