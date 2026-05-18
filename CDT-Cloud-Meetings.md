@@ -29,14 +29,23 @@ The next meetings are:
   * Jens to decide on next steps for improved collaboration and visibility of collaboration
   * Jonah to turn on code rabbit for cdt-gdb-adapter
 * News
+  * [Jens] Blog from Arm about [Eclipse CDT Cloud collaboration](https://developer.arm.com/community/arm-community-blogs/b/embedded-and-microcontrollers-blog/posts/building-better-embedded-debugging-together)
 * Marketing [Philip/Jonas]
 * CDT Cloud Update [Philip]
 * Component Updates
   * [CDT Cloud Blueprint](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint) [Stefan]
   * [Trace Compass Cloud](https://github.com/eclipse-cdt-cloud/vscode-trace-extension) [Matthew]
   * [CDT GDB DAP Adapter](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter) and [Amalgamator](https://github.com/eclipse-cdt-cloud/cdt-amalgamator) [Jonah/Jens]
+    * [Jens]
+      * CDT GDB Adapter 1.8.1 release with bug fixes mentioned already last month (Thanks to Asim!)
+        * No extension release since 1.7.0!
+      * Couple of changes in the pipe: memory change notifications, edit watch expression values, breakpoint handler race conditions, highlight possible breakpoint locations
   * [VS Code Memory Inspector](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector) [Jens]
+    * [Jens]
+      * Pending contribution - [show memory inspector in watch view context](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector/pull/166), couldn't make it work yet and then vacation.
+      * New issues to triage.
   * [VS Code Peripheral Inspector](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector) [Jens]
+    * [Jens]: One new issue regarding `definitionPath` usage, need to reply
   * [VS Code Serial Monitor](https://github.com/eclipse-cdt-cloud/vscode-serial-monitor) [Jens]
   * [VS Code Clangd Multi-project](https://github.com/eclipse-cdt-cloud/vscode-clangd) [Philip]
 * New Initiatives & Ideas
