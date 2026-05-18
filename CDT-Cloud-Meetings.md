@@ -16,18 +16,53 @@ The next meetings are:
   * Monday, Apr 27, 2026 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
   * Monday, May 18, 2026 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
   * Monday, Jun 22, 2026 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
+  * Monday, Jul 27, 2026 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
 
 ## Agenda
+
+### June 22, 2026
+
+* Welcome [All]
+  * New attendee introductions
+* Action items from previous meetings [All]
+  * Ideas for a new name of CDT Cloud (given that Eclipse Cloud DevTools is renaming too)
+  * Jens to decide on next steps for improved collaboration and visibility of collaboration
+  * Jonah to turn on code rabbit for cdt-gdb-adapter
+* News
+* Marketing [Philip/Jonas]
+* CDT Cloud Update [Philip]
+* Component Updates
+  * [CDT Cloud Blueprint](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint) [Stefan]
+  * [Trace Compass Cloud](https://github.com/eclipse-cdt-cloud/vscode-trace-extension) [Matthew]
+     * Need help with commits. (Only one committer)
+     * MCP Apps for Theia-IDE https://github.com/eclipse-theia/theia/pull/17489
+     * MCP Hooks for Theia-IDE
+  * [CDT GDB DAP Adapter](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter) and [Amalgamator](https://github.com/eclipse-cdt-cloud/cdt-amalgamator) [Jonah/Jens]
+    * [Jens]
+  * [VS Code Memory Inspector](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector) [Jens]
+    * [Jens]
+  * [VS Code Peripheral Inspector](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector) [Jens]
+    * [Jens]
+  * [VS Code Serial Monitor](https://github.com/eclipse-cdt-cloud/vscode-serial-monitor) [Jens]
+  * [VS Code Clangd Multi-project](https://github.com/eclipse-cdt-cloud/vscode-clangd) [Philip]
+* New Initiatives & Ideas
+  * Hardware Breakpoints [Paul]
+  * Web debugging with cdt-gdb-adapter [Paul]
+  * Multicore Debug? [Session-specific Breakpoint support](https://github.com/microsoft/vscode/issues/181794) in VS Code [Jens]
+* AoB
+* Confirm next meeting
+  * 27 Jul
+* New actions log
 
 ### May 18, 2026 (Philip)
 
 * Welcome [All]
   * New attendee introductions
 * Action items from previous meetings [All]
-  * blueprint vs IDE naming vs Merging CDT Cloud Blueprint into Theia IDE
-  * Ideas for a new name of CDT Cloud (given that Eclipse Cloud DevTools is renaming too)
-  * Jens to decide on next steps for improved collaboration and visibility of collaboration
-  * Jonah to turn on code rabbit for cdt-gdb-adapter
+  * blueprint vs IDE naming vs Merging CDT Cloud Blueprint into Theia IDE --> Merge into Theia IDE
+  * Ideas for a new name of CDT Cloud (given that Eclipse Cloud DevTools is renaming too) --> pushed to next meeting
+  * Jens to decide on next steps for improved collaboration and visibility of collaboration --> pushed to next meeting
+  * Jonah to turn on code rabbit for cdt-gdb-adapter --> pushed to next meeting
 * News
   * [Jens] Blog from Arm about [Eclipse CDT Cloud collaboration](https://developer.arm.com/community/arm-community-blogs/b/embedded-and-microcontrollers-blog/posts/building-better-embedded-debugging-together)
 * Marketing [Philip/Jonas]
@@ -47,6 +82,7 @@ The next meetings are:
     * [Jens]
       * Pending contribution - [show memory inspector in watch view context](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector/pull/166), couldn't make it work yet and then vacation.
       * New issues to triage.
+    * [Philip] Will ask the team to compare and decide on what to keep in Theia IDE -- Theia Memory Extension or VS Code Memory Inspector
   * [VS Code Peripheral Inspector](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector) [Jens]
     * [Jens]: One new issue regarding `definitionPath` usage, need to reply
   * [VS Code Serial Monitor](https://github.com/eclipse-cdt-cloud/vscode-serial-monitor) [Jens]
