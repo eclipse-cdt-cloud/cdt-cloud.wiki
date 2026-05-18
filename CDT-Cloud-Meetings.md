@@ -35,6 +35,9 @@ The next meetings are:
 * Component Updates
   * [CDT Cloud Blueprint](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint) [Stefan]
   * [Trace Compass Cloud](https://github.com/eclipse-cdt-cloud/vscode-trace-extension) [Matthew]
+     * Need help with commits. (Only one committer)
+     * MCP Apps for Theia-IDE https://github.com/eclipse-theia/theia/pull/17489
+     * MCP Hooks for Theia-IDE
   * [CDT GDB DAP Adapter](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter) and [Amalgamator](https://github.com/eclipse-cdt-cloud/cdt-amalgamator) [Jonah/Jens]
     * [Jens]
       * CDT GDB Adapter 1.8.1 release with bug fixes mentioned already last month (Thanks to Asim!)
