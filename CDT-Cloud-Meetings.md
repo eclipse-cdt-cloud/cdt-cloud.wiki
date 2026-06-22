@@ -39,11 +39,22 @@ The next meetings are:
      * MCP Hooks for Theia-IDE
   * [CDT GDB DAP Adapter](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter) and [Amalgamator](https://github.com/eclipse-cdt-cloud/cdt-amalgamator) [Jonah/Jens]
     * [Jens]
+      * CDT GDB Adapter Extension v2.8.0, incl. CDT GDB Adapter 1.9.0
+        * Handle memory notifications, set expression values (watch values), breakpoint locations request for marking active source lines, bug fixes. (Thanks Omar, Asim, Christian!)
+      * Changes since
+        * Done: Refactor for downstream variants, fix for anonymous unions/structs, attach memory reference to evaluate responses (Thanks Christian and Omar!)
+        * In Progress: Keep threads stopped on attach, de-duplicate error messages in debug console, defect fix/extension setting/source context menu entry for marking active source lines (Thanks Christian and Omar!)
+      * Plan: release after in-progress ones complete
   * [VS Code Memory Inspector](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector) [Jens]
     * [Jens]
+      * Done: "Show in Memory Inspector" in Watch context (Thanks, xoriath!), React dependency update (Thanks Stavros!)
+      * In Review: Fix for hex file loading with address > 0x80000000 (Thanks, Stavros!)
   * [VS Code Peripheral Inspector](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector) [Jens]
     * [Jens]
+      * In Progress: Fix around display when loading data and publishing API package to GitHub NPM registry (Thanks Omar!)
+      * Plan: release after in-progress ones complete, among others to test including the published package
   * [VS Code Serial Monitor](https://github.com/eclipse-cdt-cloud/vscode-serial-monitor) [Jens]
+    * [Jens]: No update
   * [VS Code Clangd Multi-project](https://github.com/eclipse-cdt-cloud/vscode-clangd) [Philip]
 * New Initiatives & Ideas
   * Hardware Breakpoints [Paul]
