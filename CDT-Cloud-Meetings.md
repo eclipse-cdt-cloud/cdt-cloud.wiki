@@ -49,6 +49,7 @@ The next meetings are:
     * [Jens]
       * Done: "Show in Memory Inspector" in Watch context (Thanks, xoriath!), React dependency update (Thanks Stavros!)
       * In Review: Fix for hex file loading with address > 0x80000000 (Thanks, Stavros!)
+      * [Feature Parity with Theia Extension](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector/issues/5) (were talking about this a while ago)
   * [VS Code Peripheral Inspector](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector) [Jens]
     * [Jens]
       * In Progress: Fix around display when loading data and publishing API package to GitHub NPM registry (Thanks Omar!)
