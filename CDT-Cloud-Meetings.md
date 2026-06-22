@@ -20,36 +20,51 @@ The next meetings are:
 
 ## Agenda
 
-### June 22, 2026
+
+### June 22, 2026 (Jonah)
 
 * Welcome [All]
   * New attendee introductions
 * Action items from previous meetings [All]
   * Ideas for a new name of CDT Cloud (given that Eclipse Cloud DevTools is renaming too)
+    * Considered just CDT, or maybe Eclipse Embedded Tools or align with cloud devtools
+    * Action: Philip to coordiante 
   * Jens to decide on next steps for improved collaboration and visibility of collaboration
+    * Spent some time looking at how project boards could work in GitHub tooling
+    * Exploration of a board is https://github.com/orgs/eclipse-cdt-cloud/projects/2/views/3 (for now committer only)
   * Jonah to turn on code rabbit for cdt-gdb-adapter
 * News
+  * News is split across component updates
 * Marketing [Philip/Jonas]
-* CDT Cloud Update [Philip]
+  * Some marketing to be done if/when project is renamed
+  * Major release of a component should be promoted - component leads should advise Philip
 * Component Updates
   * [CDT Cloud Blueprint](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint) [Stefan]
+    * CDT Cloud Blueprint being migrated to Theia
+    * This will be promoted too
+    * Planned at the end of summer break (TBC)
+    * https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint/issues/107
   * [Trace Compass Cloud](https://github.com/eclipse-cdt-cloud/vscode-trace-extension) [Matthew]
-     * Need help with commits. (Only one committer)
-     * MCP Apps for Theia-IDE https://github.com/eclipse-theia/theia/pull/17489
-     * MCP Hooks for Theia-IDE
-  * [CDT GDB DAP Adapter](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter) and [Amalgamator](https://github.com/eclipse-cdt-cloud/cdt-amalgamator) [Jonah/Jens]
+    * Arnaud is helping with reviews (specifically timeline chart PR) and will help in future with MCP
+    * Need help with commits. (Only one committer - Arnaud will be one soon, when paperwork is done)
+    * MCP Apps for Theia-IDE https://github.com/eclipse-theia/theia/pull/17489 (now merged)
+    * MCP Hooks for Theia-IDE
+  * [CDT GDB DAP Adapter](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter) and [Amalgamator](https://github.com/eclipse-cdt-cloud/cdt-amalgamator) [Jens/Jonah]
     * [Jens]
       * CDT GDB Adapter Extension v2.8.0, incl. CDT GDB Adapter 1.9.0
         * Handle memory notifications, set expression values (watch values), breakpoint locations request for marking active source lines, bug fixes. (Thanks Omar, Asim, Christian!)
       * Changes since
         * Done: Refactor for downstream variants, fix for anonymous unions/structs, attach memory reference to evaluate responses (Thanks Christian and Omar!)
         * In Progress: Keep threads stopped on attach, de-duplicate error messages in debug console, defect fix/extension setting/source context menu entry for marking active source lines (Thanks Christian and Omar!)
-      * Plan: release after in-progress ones complete
+      * Plan: release after in-progress ones complete (around the end of the month or early July)
+    * [PR #548](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter/pull/548) needs review
+    * Jonah to mark Amalgamator as archived, all discussions are complete
   * [VS Code Memory Inspector](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector) [Jens]
     * [Jens]
       * Done: "Show in Memory Inspector" in Watch context (Thanks, xoriath!), React dependency update (Thanks Stavros!)
       * In Review: Fix for hex file loading with address > 0x80000000 (Thanks, Stavros!)
       * [Feature Parity with Theia Extension](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector/issues/5) (were talking about this a while ago)
+    * Action: Paul to create ticket for variables overlay behaviour
   * [VS Code Peripheral Inspector](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector) [Jens]
     * [Jens]
       * In Progress: Fix around display when loading data and publishing API package to GitHub NPM registry (Thanks Omar!)
@@ -59,8 +74,13 @@ The next meetings are:
   * [VS Code Clangd Multi-project](https://github.com/eclipse-cdt-cloud/vscode-clangd) [Philip]
 * New Initiatives & Ideas
   * Hardware Breakpoints [Paul]
+    * Some of the changes already merged
+    * More changes planned still in the future - https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter/pull/536#issuecomment-4519155650
   * Web debugging with cdt-gdb-adapter [Paul]
+    * No actions planned
+    * Renesas are using web debugging in release products now
   * Multicore Debug? [Session-specific Breakpoint support](https://github.com/microsoft/vscode/issues/181794) in VS Code [Jens]
+* Confrences relevant to project
 * AoB
 * Confirm next meeting
   * 27 Jul
