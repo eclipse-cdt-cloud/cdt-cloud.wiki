@@ -11,15 +11,11 @@ You can also import the [open CDT Cloud meeting calendar](https://calendar.googl
 
 The next meetings are:
 
-  * Monday, Feb 23, 2026 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
-  * Monday, Mar 23, 2026 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
-  * Monday, Apr 27, 2026 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
-  * Monday, May 18, 2026 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
   * Monday, Jun 22, 2026 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
   * Monday, Jul 27, 2026 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
+  * Monday, Aug 24, 2026 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
 
 ## Agenda
-
 
 ### July 27, 2026 (Philip)
 
