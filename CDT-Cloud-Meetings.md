@@ -27,8 +27,10 @@ The next meetings are:
   * New attendee introductions
 * Action items from previous meetings [All]
   * Ideas for a new name of CDT Cloud (given that Eclipse Cloud DevTools is renaming too)
-    * Considered just CDT, or maybe Eclipse Embedded Tools or align with cloud devtools
     * Action: Philip to coordiante 
+    * Considered maybe Eclipse Embedded Tools or align with cloud devtools
+    * Cloud DevTools WG is renaming into *Tool Builders Foundation*
+    * *Embedded Tool Builders Foundation*?
   * Jens to decide on next steps for improved collaboration and visibility of collaboration
     * No significant progress since June meeting, still committed to drive forward.
     * Exploration of a board is https://github.com/orgs/eclipse-cdt-cloud/projects/2/views/3 (for now committer only)
