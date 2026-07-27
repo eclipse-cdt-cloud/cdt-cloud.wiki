@@ -23,7 +23,7 @@ The next meetings are:
   * New attendee introductions
 * Action items from previous meetings [All]
   * Ideas for a new name of CDT Cloud (given that Eclipse Cloud DevTools is renaming too)
-    * Action: Philip to coordiante 
+    * Action: Philip to coordinate 
     * Considered maybe Eclipse Embedded Tools or align with cloud devtools
     * Cloud DevTools WG is renaming into *Tool Builders Foundation*
     * *Embedded Tool Builders Foundation*?
@@ -63,7 +63,6 @@ The next meetings are:
             * See changelog for [1.9.1](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector/blob/main/CHANGELOG.md#v191---2026-06-24) and [1.9.2](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector/blob/main/CHANGELOG.md#v192---2026-06-24) for changes published first with 1.9.2 to OpenVSX/VS Code Marketplace.
   * [VS Code Serial Monitor](https://github.com/eclipse-cdt-cloud/vscode-serial-monitor) [Jens]
     * [Jens]: No update
-  * [VS Code Clangd Multi-project](https://github.com/eclipse-cdt-cloud/vscode-clangd) [Philip]
 * New Initiatives & Ideas
   * Hardware Breakpoints [Paul]
     * Some of the changes already merged
