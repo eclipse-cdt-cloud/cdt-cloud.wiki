@@ -75,7 +75,7 @@ The next meetings are:
 * Confrences relevant to project
 * AoB
 * Confirm next meeting
-  * 27 Jul
+  * 24 August
 * New actions log
 
 ### June 22, 2026 (Jonah)
