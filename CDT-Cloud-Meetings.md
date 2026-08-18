@@ -14,6 +14,8 @@ The next meetings are:
   * Monday, Jun 22, 2026 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
   * Monday, Jul 27, 2026 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
   * Monday, Aug 24, 2026 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
+  * Monday, Sep 28, 2026 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
+  * Monday, Oct 26, 2026 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
 
 ## Agenda
 
