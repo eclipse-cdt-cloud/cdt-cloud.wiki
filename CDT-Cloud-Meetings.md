@@ -19,6 +19,31 @@ The next meetings are:
 
 ## Agenda
 
+### August 24, 2026
+* Welcome [All]
+  * New attendee introductions
+* Action items from previous meetings [All]
+  * Ideas for a new name of CDT Cloud (given that Eclipse Cloud DevTools is renaming too)
+    * Action: Philip to coordinate 
+    * Considered maybe Eclipse Embedded Tools or align with cloud devtools
+    * Cloud DevTools WG is renaming into *Tool Builders Foundation*
+    * *Embedded Tool Builders Foundation*?
+  * Jens to decide on next steps for improved collaboration and visibility of collaboration
+    * No significant progress since June meeting, still committed to drive forward.
+    * Exploration of a board is https://github.com/orgs/eclipse-cdt-cloud/projects/2/views/3 (for now committer only)
+  * Jonah to turn on code rabbit for cdt-gdb-adapter
+* News
+  * News is split across component updates
+* Marketing [Philip/Jonas]
+  * Some marketing to be done if/when project is renamed
+  * Major release of a component should be promoted - component leads should advise Philip
+* Component Updates
+  * [CDT Cloud Blueprint](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint) [Stefan]
+    * Planned for Q3: https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint/issues/107
+  * [Trace Compass Cloud](https://github.com/eclipse-cdt-cloud/vscode-trace-extension) [Matthew] Cannot make it, arm feature idea is implemented, stuck since we cannot publish to npm. opened a bug with ef. 
+  * [CDT GDB DAP Adapter](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter) and [Amalgamator](https://github.com/eclipse-cdt-cloud/cdt-amalgamator) [Jens/Jonah]
+
+
 ### July 27, 2026 (Philip)
 
 * Welcome [All]
