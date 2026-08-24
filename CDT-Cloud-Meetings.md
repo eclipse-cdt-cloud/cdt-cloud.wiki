@@ -42,6 +42,7 @@ The next meetings are:
     * Planned for Q3: https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint/issues/107
   * [Trace Compass Cloud](https://github.com/eclipse-cdt-cloud/vscode-trace-extension) [Matthew] Cannot make it, arm feature idea is implemented, stuck since we cannot publish to npm. opened a bug with ef. 
   * [CDT GDB DAP Adapter](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter) and [Amalgamator](https://github.com/eclipse-cdt-cloud/cdt-amalgamator) [Jens/Jonah]
+    * [Christian]: Discussion welcome in [#567 How to support GDB’s symbol index cache?](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter/issues/567)
 
 
 ### July 27, 2026 (Philip)
