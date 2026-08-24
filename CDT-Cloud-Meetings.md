@@ -46,6 +46,7 @@ The next meetings are:
   * [Trace Compass Cloud](https://github.com/eclipse-cdt-cloud/vscode-trace-extension) [Matthew] Cannot make it, arm feature idea is implemented, stuck since we cannot publish to npm. opened a bug with ef. 
   * [CDT GDB DAP Adapter](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter) and [Amalgamator](https://github.com/eclipse-cdt-cloud/cdt-amalgamator) [Jens/Jonah]
     * [Christian]: Discussion welcome in [#567 How to support GDB’s symbol index cache?](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter/issues/567)
+    * [Omar/Jens]: Stalled discussion [#540 Default display values of Core Registers](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter/issues/540)
     * CDT GDB Adapter Extension [v2.9.1](https://github.com/eclipse-cdt-cloud/cdt-gdb-vscode/releases/tag/v2.9.1) released, defect fixes in new features (active source line highlight)
     * Pending PRs - need to follow up
       * [#565 - Invalidate variables after writing memory](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter/pull/565)
