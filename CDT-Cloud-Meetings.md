@@ -29,8 +29,11 @@ The next meetings are:
     * Cloud DevTools WG is renaming into *Tool Builders Foundation*
     * *Embedded Tool Builders Foundation*?
   * Jens to decide on next steps for improved collaboration and visibility of collaboration
-    * No significant progress since June meeting, still committed to drive forward.
-    * Exploration of a board is https://github.com/orgs/eclipse-cdt-cloud/projects/2/views/3 (for now committer only)
+    * More experimentation
+      * [Project board](https://github.com/orgs/eclipse-cdt-cloud/projects/2/views/3) (for now committer only)
+      * [Milestones](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector/milestones): have one per repo labeled "Next Release" and rename at release time. Can help with reporting/awareness if updated when a new piece of work is picked up.
+      * Any concerns with test-driving this further in the open? Probably needs some documentation.
+    * Agree with statement from someone else: Real problem is to find information on the project at landing page. Especially "how to get involved" or "monthly meetings" on the front-page. Next step to draft something there.
   * Jonah to turn on code rabbit for cdt-gdb-adapter
 * News
   * News is split across component updates
@@ -43,6 +46,30 @@ The next meetings are:
   * [Trace Compass Cloud](https://github.com/eclipse-cdt-cloud/vscode-trace-extension) [Matthew] Cannot make it, arm feature idea is implemented, stuck since we cannot publish to npm. opened a bug with ef. 
   * [CDT GDB DAP Adapter](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter) and [Amalgamator](https://github.com/eclipse-cdt-cloud/cdt-amalgamator) [Jens/Jonah]
     * [Christian]: Discussion welcome in [#567 How to support GDB’s symbol index cache?](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter/issues/567)
+    * CDT GDB Adapter Extension [v2.9.1](https://github.com/eclipse-cdt-cloud/cdt-gdb-vscode/releases/tag/v2.9.1) released, defect fixes in new features (active source line highlight)
+    * Pending PRs - need to follow up
+      * [#565 - Invalidate variables after writing memory](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter/pull/565)
+      * [#566 - Show global variables in Variables view](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter/pull/566)
+  * [VS Code Memory Inspector](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector) [Jens]
+    * Some progress by Omar and myself to prepare a release (dependency updates).
+  * [VS Code Peripheral Inspector](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector) [Jens]
+    * [#130 - Add API to re-initialize peripheral view with deferred SVD path](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector/pull/130)
+    * Not yet released.
+  * [VS Code Serial Monitor](https://github.com/eclipse-cdt-cloud/vscode-serial-monitor) [Jens]
+    * No update
+* New Initiatives & Ideas
+  * Hardware Breakpoints [Paul]
+    * Some of the changes already merged
+    * More changes planned still in the future - https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter/pull/536#issuecomment-4519155650
+  * Web debugging with cdt-gdb-adapter [Paul]
+    * No actions planned
+    * Renesas are using web debugging in release products now
+  * Multicore Debug? [Session-specific Breakpoint support](https://github.com/microsoft/vscode/issues/181794) in VS Code [Jens]
+* Confrences relevant to project
+* AoB
+* Confirm next meeting
+  * 24 August
+* New actions log
 
 
 ### July 27, 2026 (Philip)
