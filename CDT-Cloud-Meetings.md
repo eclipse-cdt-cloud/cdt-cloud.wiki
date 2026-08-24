@@ -30,8 +30,7 @@ The next meetings are:
     * *Embedded Tool Builders Foundation*?
   * Jens to decide on next steps for improved collaboration and visibility of collaboration
     * More experimentation
-      * [Project board](https://github.com/orgs/eclipse-cdt-cloud/projects/2/views/3) (for now committer only)
-      * [Milestones](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector/milestones): have one per repo labeled "Next Release" and rename at release time. Can help with reporting/awareness if updated when a new piece of work is picked up.
+      * [Project board](https://github.com/orgs/eclipse-cdt-cloud/projects/2/views/3) (for now committer only), [Milestones](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector/milestones). Have one milestone per repo labeled "Next Release" and rename to release version at release time. Would help with reporting/awareness of what went/goes in when if maintained.
       * Any concerns with test-driving this further in the open? Probably needs some documentation.
     * Agree with statement from someone else: Real problem is to find information on the project at landing page. Especially "how to get involved" or "monthly meetings" on the front-page. Next step to draft something there.
   * Jonah to turn on code rabbit for cdt-gdb-adapter
