@@ -68,7 +68,7 @@ The next meetings are:
 * Confrences relevant to project
 * AoB
 * Confirm next meeting
-  * 24 August
+  * Sep 28
 * New actions log
 
 
