@@ -19,6 +19,49 @@ The next meetings are:
 
 ## Agenda
 
+### Sep 28, 2026
+* Welcome [All]
+  * New attendee introductions
+* Action items from previous meetings [All]
+  * Ideas for a new name of CDT Cloud (given that Eclipse Cloud DevTools is renaming too)
+    * Action: Philip to coordinate 
+    * Considered maybe Eclipse Embedded Tools or align with cloud devtools
+    * Cloud DevTools WG is renaming into *Tool Builders Foundation*
+    * *Embedded Tool Builders Foundation*?
+  * Jens to decide on next steps for improved collaboration and visibility of collaboration
+    * More experimentation
+      * [Project board](https://github.com/orgs/eclipse-cdt-cloud/projects/2/views/3) (for now committer only), [Milestones](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector/milestones). Have one milestone per repo labeled "Next Release" and rename to release version at release time. Would help with reporting/awareness of what went/goes in when if maintained.
+      * Any concerns with test-driving this further in the open? Probably needs some documentation.
+    * Agree with statement from someone else: Real problem is to find information on the project at landing page. Especially "how to get involved" or "monthly meetings" on the front-page. Next step to draft something there.
+  * Jonah to turn on code rabbit for cdt-gdb-adapter
+* News
+  * News is split across component updates
+* Marketing [Philip/Jonas]
+  * Some marketing to be done if/when project is renamed
+  * TheiaCon Talk Proposals?
+* Component Updates
+  * [CDT Cloud Blueprint](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint) [Stefan]
+    * Planned for Q3: https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint/issues/107
+  * [Trace Compass Cloud](https://github.com/eclipse-cdt-cloud/vscode-trace-extension) [Matthew] Cannot make it, arm feature idea is implemented, stuck since we cannot publish to npm. opened a bug with ef. 
+  * [CDT GDB DAP Adapter](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter) and [Amalgamator](https://github.com/eclipse-cdt-cloud/cdt-amalgamator) [Jens/Jonah]
+  * [VS Code Memory Inspector](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector) [Jens]
+  * [VS Code Peripheral Inspector](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector) [Jens]
+  * [VS Code Serial Monitor](https://github.com/eclipse-cdt-cloud/vscode-serial-monitor) [Jens]
+* New Initiatives & Ideas
+  * Hardware Breakpoints [Paul]
+    * Some of the changes already merged
+    * More changes planned still in the future - https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter/pull/536#issuecomment-4519155650
+  * Web debugging with cdt-gdb-adapter [Paul]
+    * No actions planned
+    * Renesas are using web debugging in release products now
+  * Multicore Debug? [Session-specific Breakpoint support](https://github.com/microsoft/vscode/issues/181794) in VS Code [Jens]
+* Confrences relevant to project
+* AoB
+* Confirm next meeting
+  * Oct 26
+* New actions log
+
+
 ### August 24, 2026
 * Welcome [All]
   * New attendee introductions
