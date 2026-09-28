@@ -44,6 +44,7 @@ The next meetings are:
   * [CDT GDB DAP Adapter](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter) and [Amalgamator](https://github.com/eclipse-cdt-cloud/cdt-amalgamator) [Jens/Jonah]
     * [cdt-gdb-adapter #565](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter/pull/565): Invalidate variables after writing memory
     * [In Progress] - [cdt-gdb-adapter #566](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter/pull/566): Show global variables in Variables view
+    * [In Progress] - [cdt-gdb-adapter #253](https://github.com/eclipse-cdt-cloud/cdt-gdb-vscode/pull/253): Removes amalgamator from extension
   * [VS Code Memory Inspector](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector) [Jens]
     * [Memory Inspector 1.3.0](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector/releases/tag/v1.3.0) Release
       * Opt-in data breakpoint support, open from Watch window, hex file load support for addresses with MSB set, broken cell updates/rendering, dependency updates.
