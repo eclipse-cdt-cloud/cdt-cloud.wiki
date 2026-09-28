@@ -33,7 +33,7 @@ The next meetings are:
       * [Project board](https://github.com/orgs/eclipse-cdt-cloud/projects/2/views/3) (for now committer only), [Milestones](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector/milestones). Have one milestone per repo labeled "Next Release" and rename to release version at release time. Would help with reporting/awareness of what went/goes in when if maintained.
       * Any concerns with test-driving this further in the open? Probably needs some documentation.
     * Agree with statement from someone else: Real problem is to find information on the project at landing page. Especially "how to get involved" or "monthly meetings" on the front-page. Next step to draft something there.
-  * Jonah to turn on code rabbit for cdt-gdb-adapter
+  * Jonah to turn on code rabbit for cdt-gdb-adapter (in progress, [EF helpdesk !7910](https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/work_items/7910))
 * News
   * News is split across component updates
 * Marketing [Philip/Jonas]
