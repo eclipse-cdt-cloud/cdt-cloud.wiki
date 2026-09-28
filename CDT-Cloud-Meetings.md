@@ -29,10 +29,8 @@ The next meetings are:
     * Cloud DevTools WG is renaming into *Tool Builders Foundation*
     * *Embedded Tool Builders Foundation*?
   * Jens to decide on next steps for improved collaboration and visibility of collaboration
-    * More experimentation
-      * [Project board](https://github.com/orgs/eclipse-cdt-cloud/projects/2/views/3) (for now committer only), [Milestones](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector/milestones). Have one milestone per repo labeled "Next Release" and rename to release version at release time. Would help with reporting/awareness of what went/goes in when if maintained.
-      * Any concerns with test-driving this further in the open? Probably needs some documentation.
-    * Agree with statement from someone else: Real problem is to find information on the project at landing page. Especially "how to get involved" or "monthly meetings" on the front-page. Next step to draft something there.
+    * [Debug Project board](https://github.com/orgs/eclipse-cdt-cloud/projects/2/views/3), [Milestones](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector/milestones). One milestone per repo labeled "Next Release", rename to release version at release time to track changes going into a release. (Needs documentation somewhere)
+    * `eclipse-cdt-cloud` GH Landing Page Draft: TODO - attach the files.
   * Jonah to turn on code rabbit for cdt-gdb-adapter (in progress, [EF helpdesk !7910](https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/work_items/7910))
 * News
   * News is split across component updates
@@ -44,9 +42,15 @@ The next meetings are:
     * Planned for Q3: https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint/issues/107
   * [Trace Compass Cloud](https://github.com/eclipse-cdt-cloud/vscode-trace-extension) [Matthew] Cannot make it, arm feature idea is implemented, stuck since we cannot publish to npm. opened a bug with ef. 
   * [CDT GDB DAP Adapter](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter) and [Amalgamator](https://github.com/eclipse-cdt-cloud/cdt-amalgamator) [Jens/Jonah]
+    * [cdt-gdb-adapter #565](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter/pull/565): Invalidate variables after writing memory
+    * [In Progress] - [cdt-gdb-adapter #566](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter/pull/566): Show global variables in Variables view
   * [VS Code Memory Inspector](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector) [Jens]
+    * [Memory Inspector 1.3.0](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector/releases/tag/v1.3.0) Release
+      * Opt-in data breakpoint support, open from Watch window, hex file load support for addresses with MSB set, broken cell updates/rendering, dependency updates.
   * [VS Code Peripheral Inspector](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector) [Jens]
+    * No updates
   * [VS Code Serial Monitor](https://github.com/eclipse-cdt-cloud/vscode-serial-monitor) [Jens]
+    * No updates
 * New Initiatives & Ideas
   * Hardware Breakpoints [Paul]
     * Some of the changes already merged
