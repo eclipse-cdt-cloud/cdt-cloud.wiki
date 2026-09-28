@@ -40,7 +40,16 @@ The next meetings are:
 * Component Updates
   * [CDT Cloud Blueprint](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint) [Stefan]
     * Planned for Q3: https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint/issues/107
-  * [Trace Compass Cloud](https://github.com/eclipse-cdt-cloud/vscode-trace-extension) [Matthew] Cannot make it, arm feature idea is implemented, stuck since we cannot publish to npm. opened a bug with ef. 
+  * [Trace Compass Cloud](https://github.com/eclipse-cdt-cloud/vscode-trace-extension) [Matthew]
+    * Important topic: publishing from cdt cloud is tied to theia tokens. I [Matthew] am not a theia admin... so I cannot release my code. how can we continue without breaking things for people?
+    - Trace compass updates.
+      - Perf - New perf.data trace type parsing Linux perf files + flame chart / flame graph analyses.
+      - Add OTLP Support - OpenTelemetry (OTLP) trace support. Largest effort by far.
+      - Cursor- Adds an AI-agent trace format.
+      - Sqlite- New SQLite trace type with a self-contained zero-dependency SQLite-3 reader.
+      - Java flight recorder and thread dump
+      - xy: Add mipmap-based downsampling for XY data providers
+      - CTF cleanup
   * [CDT GDB DAP Adapter](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter) and [Amalgamator](https://github.com/eclipse-cdt-cloud/cdt-amalgamator) [Jens/Jonah]
     * [cdt-gdb-adapter #565](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter/pull/565): Invalidate variables after writing memory
     * [In Progress] - [cdt-gdb-adapter #566](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter/pull/566): Show global variables in Variables view
