@@ -27,7 +27,7 @@ The next meetings are:
     * *Embedded Tool Builders Foundation*?
   * (Ongoing) Jens to decide on next steps for improved collaboration and visibility of collaboration
     * [Debug Project board](https://github.com/orgs/eclipse-cdt-cloud/projects/2/views/3), [Milestones](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector/milestones). One milestone per repo labeled "Next Release", rename to release version at release time to track changes going into a release. (Needs documentation somewhere)
-    * `eclipse-cdt-cloud` GH Landing Page Draft: TODO PR incoming
+    * `eclipse-cdt-cloud` [organization profile README](https://github.com/eclipse-cdt-cloud) added with [`.github #2`](https://github.com/eclipse-cdt-cloud/.github/pull/2).
   * Jonah to turn on code rabbit for cdt-gdb-adapter (in progress, [EF helpdesk !7910](https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/work_items/7910))
     * Code Rabbit is on now
     * May need some tuning to make this useful
@@ -54,24 +54,26 @@ The next meetings are:
     * Upcoming changes
       * Loading XML analysis files - https://github.com/eclipse-cdt-cloud/vscode-trace-extension/pull/427
   * [CDT GDB DAP Adapter](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter) [Jens/Jonah]
-    * [In Progress] - [cdt-gdb-adapter #253](https://github.com/eclipse-cdt-cloud/cdt-gdb-vscode/pull/253): Removes amalgamator from extension
-      * About to be merged and a new release of adapter/vscode will be made
-      * The memory view is now fully removed from the extension in favour of [VS Code Memory Inspector](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector) 
-    * Discussions of future work
-      * Merge adapter/extension repos and upgrade to npm in the future.
-      * This is a nice to have, but no one has it on their todo lists yet
-    * [In Progress] - [cdt-gdb-adapter #566](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter/pull/566): Show global variables in Variables view
-      * This is returning to draft to better understand the problem.
-    * frame/thread ready to merge
-    * Jens to look into how to test auxgdb in a way that doesn't require ARM tooling
-    * Fix copyright header
-    * [In Progress] - [cdt-gdb-adapter #582](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter/pull/582): Add missing --frame --thread MI args
-      * This is now well reviewed and is about to be merged
-      * Some review comments need addressing about copyright headers
+    * cdt-gdb-adapter
+      * v2.0.0 released: bug fixes and removal of DAP custom commands for memory window.
+      * [#566](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter/pull/566) - Paused: Show global variables in Variables view
+    * CDT GDB Adapter extension
+      * v3.0.0 released: bug fixes, removal of Memory Window, removal of Amalgamator.
+      * [#254](https://github.com/eclipse-cdt-cloud/cdt-gdb-vscode/issues/254) - In progress: Multi-core debugging: Stepping on one core jumps to the other core's paused location when the first core is slow to respond
+        * Requires fixes in VS Code upstream. To follow up after if fixes are required in Theia.
+    * From last time
+      * Discussions of future work
+        * Merge adapter/extension repos and upgrade to npm in the future.
+        * This is a nice to have, but no one has it on their todo lists yet
+      * Jens to look into how to test auxgdb in a way that doesn't require ARM tooling
+      * Fix copyright header
   * [VS Code Memory Inspector](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector) [Jens]
-    * No updates
+    * No release
+    * [#198](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector/pull/198) - Done: Do not use Buffer in the extension host code (fixes browser support).
   * [VS Code Peripheral Inspector](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector) [Jens]
-    * Two releases have been made, [1.10.0](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector/releases/tag/v1.10.0) and [1.11.0](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector/releases/tag/v1.11.0). See the release pages for further details.
+    * No release
+    * [#155](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector/pull/155) - Done: Fix partial refresh so large peripherals stay in sync
+    * [#157](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector/pull/157) - Done: Give sibling I/O nodes unique ids so the tree can scroll past duplicates.
   * [VS Code Serial Monitor](https://github.com/eclipse-cdt-cloud/vscode-serial-monitor) [Jens]
     * No updates
   * Multi-project Clangd VS Code Extension updated: https://github.com/eclipse-cdt-cloud/vscode-clangd/pull/11
