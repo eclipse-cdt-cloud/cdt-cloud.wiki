@@ -11,11 +11,91 @@ You can also import the [open CDT Cloud meeting calendar](https://calendar.googl
 
 The next meetings are:
 
-  * Monday, Nov 23, 2026 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
+  * Monday, Jan 25, 2027 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
+  * Monday, Feb 22, 2027 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
+  * Monday, Mar 22, 2027 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
+  * Monday, Apr 26, 2027 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
+  * Monday, May 24, 2027 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
+  * Monday, Jun 28, 2027 · 16:00 – 17:00 CET · <https://meet.google.com/fyw-gpev-ujs>
 
 ## Agenda
 
-### Nov 23, 2026
+### Jan 25, 2027
+
+* Welcome [All]
+  * New attendee introductions
+* Action items from previous meetings [All]
+  * (Ongoing) Ideas for a new name of CDT Cloud (given that Eclipse Cloud DevTools is renaming too)
+    * Action: Philip to talk to Thomas
+    * Considered maybe Eclipse Embedded Tools or align with cloud devtools
+    * Cloud DevTools WG is renaming into *Tool Builders Foundation*
+    * *Embedded Tool Builders Foundation*?
+  * (Ongoing) Jens to decide on next steps for improved collaboration and visibility of collaboration
+    * [Debug Project board](https://github.com/orgs/eclipse-cdt-cloud/projects/2/views/3), [Milestones](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector/milestones). One milestone per repo labeled "Next Release", rename to release version at release time to track changes going into a release. (Needs documentation somewhere)
+    * `eclipse-cdt-cloud` [organization profile README](https://github.com/eclipse-cdt-cloud) added with [`.github #2`](https://github.com/eclipse-cdt-cloud/.github/pull/2).
+  - Trace Compass Cloud
+    - Jonah to work with Matthew to resolve publishing if not done already
+    - Jonah/Matthew to send out updated Trace Compass monthly meeting invite
+* News
+  * News is split across component updates
+* Marketing [Philip/Jonas]
+  * Some marketing to be done if/when project is renamed
+  * TheiaCon this week
+* Component Updates
+  * [CDT Cloud Blueprint](https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint) [Stefan]
+    * Try-Now version available: https://try.theia-cloud.io/
+    * Pending: Update website: https://github.com/eclipse-cdt-cloud/cdt-cloud-blueprint/issues/107
+  * [Trace Compass Cloud](https://github.com/eclipse-cdt-cloud/vscode-trace-extension) [Matthew]
+    * Has publishing been resolved? Action: Jonah to follow up with Matthew to get the below merged improvements released
+    * Trace Compass's monthly meeting is being rescheduled to first Wednesday of the month at 11am Ottawa / 4pm UK / 5pm EU time
+      - Action: Jonah/Matthew to send updated invitation
+    * Recent improvements to CSV and Chrome JSON export
+      - https://github.com/eclipse-cdt-cloud/vscode-trace-extension/pull/423 
+      - https://github.com/eclipse-cdt-cloud/vscode-trace-extension/pull/415
+    * Upcoming changes
+      * Loading XML analysis files - https://github.com/eclipse-cdt-cloud/vscode-trace-extension/pull/427
+  * [CDT GDB DAP Adapter](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter) [Jens/Jonah]
+    * cdt-gdb-adapter
+      * v2.0.0 released: bug fixes and removal of DAP custom commands for memory window.
+      * [#566](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter/pull/566) - Paused: Show global variables in Variables view
+    * CDT GDB Adapter extension
+      * v3.0.0 released: bug fixes, removal of Memory Window, removal of Amalgamator.
+      * [#254](https://github.com/eclipse-cdt-cloud/cdt-gdb-vscode/issues/254) - In progress: Multi-core debugging: Stepping on one core jumps to the other core's paused location when the first core is slow to respond
+        * Requires fixes in VS Code upstream. To follow up after if fixes are required in Theia.
+    * From last time
+      * Discussions of future work
+        * Merge adapter/extension repos and upgrade to npm in the future.
+        * This is a nice to have, but no one has it on their todo lists yet
+      * Jens to look into how to test auxgdb in a way that doesn't require ARM tooling
+      * Fix copyright header
+  * [VS Code Memory Inspector](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector) [Jens]
+    * No release
+    * [#198](https://github.com/eclipse-cdt-cloud/vscode-memory-inspector/pull/198) - Done: Do not use Buffer in the extension host code (fixes browser support).
+  * [VS Code Peripheral Inspector](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector) [Jens]
+    * No release
+    * [#155](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector/pull/155) - Done: Fix partial refresh so large peripherals stay in sync
+    * [#157](https://github.com/eclipse-cdt-cloud/vscode-peripheral-inspector/pull/157) - Done: Give sibling I/O nodes unique ids so the tree can scroll past duplicates.
+  * [VS Code Serial Monitor](https://github.com/eclipse-cdt-cloud/vscode-serial-monitor) [Jens]
+    * No updates
+  * Multi-project Clangd VS Code Extension updated: https://github.com/eclipse-cdt-cloud/vscode-clangd/pull/11
+* New Initiatives & Ideas
+  * Hardware Breakpoints [Paul]
+    * Some of the changes already merged
+    * More changes planned still in the future - https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter/pull/536#issuecomment-4519155650
+  * Web debugging with cdt-gdb-adapter [Paul]
+    * No actions planned
+    * Renesas are using web debugging in release products now
+  * Multicore Debug? [Session-specific Breakpoint support](https://github.com/microsoft/vscode/issues/181794) in VS Code [Jens]
+* Conferences relevant to project
+  * [Theia Con](https://www.eclipse.org/events/2026/theiacon/) is this week
+  * [OCX 2027](https://ocxconf.org/) call for papers and registration is now open
+* AoB
+* Confirm next meeting
+  * Meeting in Dec?
+  * Next year?
+* New actions log
+
+### Nov 23, 2026 (Philip)
 
 * Welcome [All]
   * New attendee introductions
@@ -86,13 +166,15 @@ The next meetings are:
     * Renesas are using web debugging in release products now
   * Multicore Debug? [Session-specific Breakpoint support](https://github.com/microsoft/vscode/issues/181794) in VS Code [Jens]
 * Conferences relevant to project
-  * [Theia Con](https://www.eclipse.org/events/2026/theiacon/) is this week
+  * [Theia Con](https://www.eclipse.org/events/2026/theiacon/) happened
   * [OCX 2027](https://ocxconf.org/) call for papers and registration is now open
 * AoB
+ * We'll do a committer review
 * Confirm next meeting
-  * Meeting in Dec?
-  * Next year?
+  * Jan 25, 2027
 * New actions log
+ * Philip: Talk to Thomas about CDT Cloud rename
+ * Committer review
 
 ### Oct 26, 2026
 
