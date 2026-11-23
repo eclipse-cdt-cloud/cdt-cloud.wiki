@@ -93,7 +93,6 @@ The next meetings are:
   * Meeting in Dec?
   * Next year?
 * New actions log
-  - 
 
 ### Oct 26, 2026
 
