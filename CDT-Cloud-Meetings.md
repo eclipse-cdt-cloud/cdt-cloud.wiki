@@ -26,6 +26,7 @@ The next meetings are:
   * New attendee introductions
 * Action items from previous meetings [All]
   * Committer review
+    * https://github.com/hoathaitran3209
   * ~Continue calendar series (Philip)~
   * (Ongoing) Ideas for a new name of CDT Cloud (given that Eclipse Cloud DevTools is renaming too)
     * Action: Philip to talk to Thomas
